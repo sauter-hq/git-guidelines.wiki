@@ -9,6 +9,7 @@ The repository names are composed of multiple *reserved keywords* separated by `
 ## Reserved keywords
 This is a list of reserved keywords for repository name compositions.
 
+
 ### product
 So that products can be found quickly the keyword *product* is reserved for them. In product-* repositories everything to get the product working should be available. This is either a repository contains all the source code and details on how to get the product built and working or repository linking different *git submodules* to find all the parts which allows the product creation.
 
@@ -18,6 +19,7 @@ So that products can be found quickly the keyword *product* is reserved for them
 * `product-modulo5-station-ecos500` : A station of the modulo5 family known as ecos500
 * `product-sensors-pressure-sdx100g1` : A pressure sensor known as sdx100g1
 
+***
 ### os
 The content of the repository is necessarily the source code an operating system.
 
@@ -28,6 +30,7 @@ The content of the repository is necessarily the source code an operating system
 * `os-emboS-arm7` : An operating system which is platform specific to arm7.
 * `os-freertos` : The freertos operating system which is platform independent, all platform specificities should be handled as branches.
 
+***
 ### lib
 Any repository prefixed with the *lib* keyword should contains a reusable library source code. And help on how to use it.
 
@@ -36,3 +39,15 @@ Any repository prefixed with the *lib* keyword should contains a reusable librar
 **Examples :**
 * `boost-cpp` : The boost library for the C++ language
 * `spring-java` : The spring library for the java language.
+
+***
+### study
+All the research and study projects needed to check the feasability of something will be prefixed by the *study-* keyword.
+
+**Name structure:** study-`<study-name>`
+
+**Examples :**
+* `study-ConfigSimpleDevicesTool` : A study about configuration tool of simple devices
+* `study-ipv6forAutomationDevices` : A study about ipv6 for automation devices
+
+***
