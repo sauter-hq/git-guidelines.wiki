@@ -1,3 +1,29 @@
 # Git Naming
 This page determines how git repositories should be named following what they contains and how they are going to be searched and used. This has been decided after observing different practices on the web and defined by the Electronic Dept. as well as the Applied Science Dept. in two meetings ([Meetings protocols](meeting-protocols-gitnaming))
 
+## Repository name composition
+The repository names are composed of multiple *reserved keywords* separated by `-`. Each concatenations of *reserved keywords* is defined by the list below.
+
+**The reserved keywords should be used only when a keyword fits perfectly, if one is missing, please define it here before usage.**
+
+### Reserved keywords
+This is a list of reserved keywords for repository name compositions.
+
+#### product
+So that products can be found quickly the keyword *product* is reserved for them. In product-* repositories everything to get the product working should be available. This is either a repository contains all the source code and details on how to get the product built and working or repository linking different *git submodules* to find all the parts which allows the product creation.
+
+**Name structure:** product-`<product-family>`-`<product-type>`-`<product-name>`
+
+**Examples :**
+* `product-modulo5-station-ecos500` : A station of the modulo5 family known as ecos500
+* `product-sensors-pressure-sdx100g1` : A pressure sensor known as sdx100g1
+
+#### os
+The content of the repository is necessarily the source code an operating system.
+
+**Name structure:** os-`<os-name>`*[-`<target-platform>` if relevant]* 
+
+**Examples :**
+* `os-linux` : The linux operating system, as it is multiplatform, or as platform port can be maintained as branch this doesn't have a specific target-platform within it's name.
+* `os-emboS-arm7` : An operating system which is platform specific to arm7.
+* `os-freertos` : The freertos operating system which is platform independent, all platform specificities should be handled as branches.
