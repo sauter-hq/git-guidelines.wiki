@@ -27,3 +27,12 @@ The content of the repository is necessarily the source code an operating system
 * `os-linux` : The linux operating system, as it is multiplatform, or as platform port can be maintained as branch this doesn't have a specific target-platform within it's name.
 * `os-emboS-arm7` : An operating system which is platform specific to arm7.
 * `os-freertos` : The freertos operating system which is platform independent, all platform specificities should be handled as branches.
+
+### lib
+Any repository prefixed with the *lib* keyword should contains a reusable library source code. And help on how to use it.
+
+**Name structure:** lib-`<lib-name>`-`<programming-language>`
+
+**Examples :**
+* `boost-cpp` : The boost library for the C++ language
+* `spring-java` : The spring library for the java language.
