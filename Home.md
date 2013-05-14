@@ -7,4 +7,4 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 * When the guidelines can be updated to reflect the new best-practice as learned by experience.
 
 ## Common rules
-* [Git repository naming](git-naming-guidelines)
+* [Git repository naming](wiki/git-naming-guidelines)
