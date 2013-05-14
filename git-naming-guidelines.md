@@ -21,7 +21,7 @@ So that products can be found quickly the keyword *product* is reserved for them
 #### os
 The content of the repository is necessarily the source code an operating system.
 
-**Name structure:** os-`<os-name>`*[-`<target-platform>` if relevant]* 
+**Name structure:** os-`<os-name>` *[-`<target-platform>` if relevant]* 
 
 **Examples :**
 * `os-linux` : The linux operating system, as it is multiplatform, or as platform port can be maintained as branch this doesn't have a specific target-platform within it's name.
