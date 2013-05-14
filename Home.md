@@ -8,3 +8,4 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 ## Common rules
 * [Git repository naming](wiki/git-naming-guidelines)
+* [Code and Documentation](wiki/code-and-documentation)
