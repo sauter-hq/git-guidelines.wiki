@@ -9,3 +9,6 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 ## Common rules
 * [Git repository naming](wiki/git-naming-guidelines)
 * [Code and Documentation](wiki/code-and-documentation)
+
+## Recommendations for project- and organization-managers
+* [Learn about Teams, Organizations and access rights](Managing-access-control-lists)
