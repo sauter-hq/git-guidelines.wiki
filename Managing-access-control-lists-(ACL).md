@@ -21,5 +21,26 @@ If you only have read access and you desperately need to add code, here's what t
 
 3. Create a pull request _on the Github webinterface_. The maintainer of the project can then quickly review and merge your changes into the main repository.
 
-## Teams (think of them as groups)
+## Users, Organizations, Teams
+### Team (group)
+* A Team is a group of users.
 
+* A Team always belongs to **one** Organization.
+
+* A Team has **one** permission type assigned to it. (Read Only, Read+Write, Read+Write+RepoAdmin)
+
+### User (account)
+* A User is a user account. Each real life User has one account. Nothing fancy here.
+
+* A User can have multiple repositories attached to him/her.
+
+* A User is **not** associated with an Organization at all.
+
+* A User can be in multiple teams (and therefore in multiple Organizations).
+
+### Organization (account)
+* An Organization can have multiple repositories attached to it.
+
+* An Organization has one or more Users defined as "owner" for management purposes.
+
+* An Organization can have multiple Teams
