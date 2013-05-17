@@ -22,12 +22,18 @@ If you only have read access and you desperately need to add code, here's what t
 3. Create a pull request _on the Github webinterface_. The maintainer of the project can then quickly review and merge your changes into the main repository.
 
 ## Users, Organizations, Teams
+The Github Teams and Organizations may appear a bit unconventional at first. But once you've understood them, they're fairly simple. As an added bonus, they force the ACL system to stay simple and not become full of exceptions and special cases.
+
+Here's how they work:
+
 ### Team (group)
 * A Team is a group of users.
 
 * A Team always belongs to **one** Organization.
 
 * A Team has **one** permission type assigned to it. (Read Only, Read+Write, Read+Write+RepoAdmin)
+
+* A Team is populated with Users by the Organization owners that the Team belongs to.
 
 ### User (account)
 * A User is a user account. Each real life User has one account. Nothing fancy here.
@@ -44,3 +50,4 @@ If you only have read access and you desperately need to add code, here's what t
 * An Organization has one or more Users defined as "owner" for management purposes.
 
 * An Organization can have multiple Teams
+
