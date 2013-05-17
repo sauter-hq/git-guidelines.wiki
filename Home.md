@@ -1,14 +1,14 @@
-# Fr. Sauter AG - Git Guidelines
+## Fr. Sauter AG - Git Guidelines
 This wiki contains the **guidelines** that should be followed on the github.ch.sauter-bc.com server to create and manage git repositories.
 
-## 3 exceptions where this guidelines don't apply
+### 3 exceptions where this guidelines don't apply
 * Personal repositories (e.g. https://github.ch.sauter-bc.com/buhldam/myrepo.git) are not concerned, but shouldn't be used for Fr. Sauter AG official products, projects, libraries...
 * For a given project there is a good reason not to use the guidelines there and they cannot be updated.
 * When the guidelines can be updated to reflect the new best-practice as learned by experience.
 
-## Common rules
+### Common rules
 * [Git repository naming](wiki/git-naming-guidelines)
 * [Code and Documentation](wiki/code-and-documentation)
 
-## Recommendations for project- and organization-managers
+### Recommendations for project- and organization-managers
 * [Learn about Teams, Organizations and access rights](Managing-access-control-lists)
