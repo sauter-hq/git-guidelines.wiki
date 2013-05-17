@@ -9,7 +9,7 @@ Due to technical limitations it is only possible to grant rights to individuals 
 
 It is **not currently possible** to grant special rights to specific folders or files within a repository.
 
-This is not specific to Github, most Git servers do not provide deeper granularity with ACLs. The reason for this is that Git has internally a limited concept of folder structure and contents. Filtering on a per-file-level can cause serious issues with certain advanced git operations git does internally. The resulting divergence between client that did accept certain commits and servers that did not will cause a nasty de-synchronisation.
+This is not specific to Github, most Git servers do not provide deeper granularity with ACLs. The reason for this is that Git has internally a limited concept of folder structure and contents. Filtering on a per-file-level can cause serious issues with certain advanced operations Git does internally. The resulting divergence between client that _did_ accept certain commits and servers that _did not_ will cause a nasty de-synchronisation.
 
 
 ## Modifying a repository without write access
