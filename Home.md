@@ -11,4 +11,4 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 * [Code and Documentation](wiki/code-and-documentation)
 
 ### Recommendations for project- and organization-managers
-* [Learn about Teams, Organizations and access rights](Managing-access-control-lists)
+* [Learn about Teams, Organizations and access rights](wiki/Managing-access-control-lists)
