@@ -1,0 +1,1 @@
+TODO: Explain issue with rightmanagement, give examples.
