@@ -56,13 +56,10 @@ A Team can have exactly one (and only one!) permission type. **This type applies
 
 However the Organization owners can decide which repositories are of interest for a Team.
 
-Here's an example scenario:
-
-There is an Organization called "Engineering".
-
-Engineering consists of 3 actual groups of people: Management, BackendCoders and FrontendCoders
-
-Engineering has several projects going, each project has an own repository.
+####Example:
+* There is an Organization called "Engineering".
+* Engineering consists of 3 actual groups of people: Management, BackendCoders and FrontendCoders
+* Engineering has several projects going, each project has an own repository.
 
 Now we go into the Organization Engineering and create 3 Teams with the names given above.
 
@@ -72,12 +69,12 @@ Now you probably wonder: Why does it ask this upon creation of the Team? Why doe
 
 ==> And this is the special part that you need to always keep in mind: **A Team's permission type is fixed and not per-repository!**
 
-So what if you need a team to have ReadWrite on one repo and ReadOnly on another in the same Organisation?
+So what if you need a Team to have ReadWrite on one repo and ReadOnly on another in the same Organisation?
 
 => You currently have two possibilities:
 
-1. Add two Teams for each actual team. One with RO and one with RW in the name. (= Ugly solution)
-2. Add a global read-only Team to the Organization containing the total of all people in all the teams. (= Better solution)
+1. Add two Teams for each actual team. One with RO and one with RW in the name. (not recommended)
+2. Add a global read-only Team to the Organization containing the total of all people in all the teams. (recommended solution)
 
 So in our example we would go into the management of the repository for Project1 and add the teams: FrontendCoders and EngineeringAllReadOnly. We _cannot_ specify their access at this time, we can only "add" them to the repository at this time.
 
