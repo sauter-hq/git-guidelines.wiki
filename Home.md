@@ -12,3 +12,6 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 ### Recommendations for project- and organization-managers
 * [Learn about Teams, Organizations and access rights](wiki/Managing-access-control-lists)
+
+### Useful helps 
+* [Import from Visual Source Safe](wiki/Import-from-Visual-Source-Safe)
