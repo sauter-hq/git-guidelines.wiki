@@ -17,4 +17,4 @@ To import Git repositories from Visual Source Safe these are the steps to follow
 
 5. Rename branch *master* as *develop* (i.e. Click on branch *master* and choose menu __Rename master...__)
 
-5. Finish by pushing the different refs by clicking __Push__ 
+5. Finish by pushing the different refs by clicking __Push__ and choosing to __Select all__ refs.
