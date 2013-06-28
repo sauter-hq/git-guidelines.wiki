@@ -53,3 +53,14 @@ It is possible that you are working on a *feature branch* and you need to merge 
 * This will end up with :
    * The *release branch* changes are merged into *master*
    * A tag named like the *release branch*
+
+## Make a hotfix on an existing release:
+* Click on the **Git Flow** button.
+* Choose the **Git Flow** action : **Start New Hotfix**
+* Give a name to the *hotfix branch* with the following pattern `bug-<product-version>-<description>` ( *e.g.* *bug-3.2.1-patch1* )
+* Make the changes to fix the problem ( *i.e* Commits them)
+* Click on the **Git Flow** button.
+* Choose the **Git Flow** action : **Finish Hotfix**
+* Let everything as default, eventually type a descriptive message for the tag.
+
+## Resolve merge problems
