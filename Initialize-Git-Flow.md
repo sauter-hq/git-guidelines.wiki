@@ -32,4 +32,4 @@ Merge another *feature branch* into your one :
 It is possible that you are working on a *feature branch* and you need to merge the feature of another *feature branch* to be able to develop further, to do this simply do the following :
 * Checkout/SwitchTo the *feature branch* you want to take as merge source ( *e.g.* *feature/new-config-files-format*)
 * Checkout/SwitchTo the *feature branch* where you want to merge things in ( *e.g.* *feature/ui-redesign*) 
-* Right click on the *feature branch* you want to merge ( *e.g.* *feature/new-config-files-format*) and click on Merge **feature branch into current branch**
+* Right click on the *feature branch* you want to merge ( *e.g.* *feature/new-config-files-format*) and click on **Merge feature branch into current branch**
