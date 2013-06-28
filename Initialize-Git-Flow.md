@@ -18,7 +18,11 @@ Working on a new experimental feature:
 Working on an existing feature :
 * Checkout the branch you want to work-on (e.g. ui-redesign)
 * Make your changes
-* Commit by clicking on the 
-
+* Commit by clicking on the **Commit** button in the upper left corner and stage the files to be changed, then finish the commit edition by clicking on **Commit** in the bottom right corner.
 * Click on **Pull** to get others developers changes and to be able to **Push**
 * Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. ui-redesign).
+
+Once the feature is finished you can merge back the changes into develop with Git Flow :
+* Click on Git Flow
+* Click on the **Finish Feature** button
+* On the new window select the feature to finish and merge back in the *develop* branch. Let everything by default ( *i.e.* Rebase unchecked, Delete branch checked and Force deletion unchecked).
