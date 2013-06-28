@@ -28,3 +28,8 @@ Once the feature is finished you can merge back the changes into develop with Gi
 * On the new window select the feature to finish and merge back in the *develop* branch. Let everything by default ( *i.e.* Rebase unchecked, Delete branch checked and Force deletion unchecked).
 * Once done the **local** *feature branch* ( *e.g.* *feature/ui-redesign*) is merged into *develop* and the **local** *feature branch* is deleted, while the branch in the remote repository is not deleted. ( **Note:** You usually want to remove the remote branch later when you tag a final version and you know you don't need any changes to a current feature. )
 
+Merge another *feature branch* into your one :
+It is possible that you are working on a *feature branch* and you need to merge the feature of another *feature branch* to be able to develop further, to do this simply do the following :
+* Checkout/SwitchTo the *feature branch* you want to take as merge source ( *e.g.* *feature/new-config-files-format*)
+* Checkout/SwitchTo the *feature branch* where you want to merge things in ( *e.g.* *feature/ui-redesign*) 
+* Right click on the *feature branch* you want to merge ( *e.g.* *feature/new-config-files-format*) and click on Merge **feature branch into current branch**
