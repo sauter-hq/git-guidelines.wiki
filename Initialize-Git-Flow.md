@@ -33,3 +33,11 @@ It is possible that you are working on a *feature branch* and you need to merge 
 * Checkout/SwitchTo the *feature branch* you want to take as merge source ( *e.g.* *feature/new-config-files-format*)
 * Checkout/SwitchTo the *feature branch* where you want to merge things in ( *e.g.* *feature/ui-redesign*) 
 * Right click on the *feature branch* you want to merge ( *e.g.* *feature/new-config-files-format*) and click on **Merge feature branch into current branch**
+
+Prepare a release for the Quality Assurance department :
+* Click on the **Git Flow** button.
+* Choose the **Git Flow** action : **Start New Release**
+* Give the release a name corresponding to the release version ( *e.g.* v3.2 )
+* Git Flow Checkout/SwitchTo automatically to the new create release branch ( *e.g.* *release/v3.2* )
+* Tag the version by clicking on the *Tag* button, give it a relevant name corresponding exactly to the version you are releasing ( *e.g.* v3.2.0.8-RC1 ).
+* Push the tags and the release branch.
