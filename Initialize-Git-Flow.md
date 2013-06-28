@@ -57,7 +57,8 @@ It is possible that you are working on a *feature branch* and you need to merge 
 ## Make a hotfix on an existing release:
 * Click on the **Git Flow** button.
 * Choose the **Git Flow** action : **Start New Hotfix**
-* Give a name to the *hotfix branch* with the following pattern `bug-<product-version>-<description>` ( *e.g.* *bug-3.2.1-patch1* )
+* Give a name to the *hotfix branch* with the following pattern `<product-version>-patch-<patch-version>` ( *e.g.* *3.2.1-patch-1* )
+   * This create a branch *hotfix/<product-version>-patch-<patch-version>* ( *e.g.* *3.2.1-patch-1* )
 * Make the changes to fix the problem ( *i.e* Commits them)
 * Click on the **Git Flow** button.
 * Choose the **Git Flow** action : **Finish Hotfix**
