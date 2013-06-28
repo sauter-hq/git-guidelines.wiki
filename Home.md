@@ -14,4 +14,5 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 * [Learn about Teams, Organizations and access rights](wiki/Managing-access-control-lists)
 
 ### Useful helps 
+* [Create a new repository](wiki/create-new-repository)
 * [Import from Visual Source Safe](wiki/Import-from-Visual-Source-Safe)
