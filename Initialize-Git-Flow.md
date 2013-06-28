@@ -19,3 +19,6 @@ Working on an existing feature :
 * Checkout the branch you want to work-on (e.g. ui-redesign)
 * Make your changes
 * Commit by clicking on the 
+
+* Click on **Pull** to get others developers changes and to be able to **Push**
+* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. ui-redesign).
