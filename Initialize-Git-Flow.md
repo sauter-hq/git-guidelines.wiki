@@ -13,5 +13,5 @@ Working on a new experimental feature:
 * Pull the new state to be up-to-date (let everything by default).
 * Click on **Git Flow** and select the *Start New Feature* button
 * Enter *Feature Name* branch (i.e. Separate words with the character "-")
-* Let the default *Start at: Latest development branch* : this should begin on the tip of the *develop* branch.
+* Let the default *Start at: Latest development branch*, this should begin on the tip of the *develop* branch.
 
