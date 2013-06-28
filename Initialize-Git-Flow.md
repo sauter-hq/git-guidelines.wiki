@@ -15,3 +15,7 @@ Working on a new experimental feature:
 * Enter *Feature Name* branch (i.e. Separate words with the character "-")
 * Let the default *Start at: Latest development branch*, this should begin on the tip of the *develop* branch.
 
+Working on an existing feature :
+* Checkout the branch you want to work-on (e.g. ui-redesign)
+* Make your changes
+* Commit by clicking on the 
