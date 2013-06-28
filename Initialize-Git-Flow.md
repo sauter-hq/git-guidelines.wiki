@@ -26,4 +26,5 @@ Once the feature is finished you can merge back the changes into develop with Gi
 * Click on Git Flow
 * Click on the **Finish Feature** button
 * On the new window select the feature to finish and merge back in the *develop* branch. Let everything by default ( *i.e.* Rebase unchecked, Delete branch checked and Force deletion unchecked).
-* Once done the **local** *feature branch* ( *e.g.* *feature/ui-redesign*) is merged into *develop* and the **local** *feature branch* the branch in the remote repository is not deleted. ( **Note:** You usually want to remove the remote branch later when you tag a final version and you know you don't need any changes to a current feature. )
+* Once done the **local** *feature branch* ( *e.g.* *feature/ui-redesign*) is merged into *develop* and the **local** *feature branch* is deleted, while the branch in the remote repository is not deleted. ( **Note:** You usually want to remove the remote branch later when you tag a final version and you know you don't need any changes to a current feature. )
+
