@@ -7,3 +7,11 @@ Initialize Git Flow by clicking on Git Flow and select the following for branche
 * Feature branch prefix : feature/
 * Release branch prefix : release/
 * Hotfix branch prefix : hotfix/
+
+Working on a new experimental feature:
+* Checkout (i.e. Checkout) the branch develop
+* Pull the new state to be up-to-date (let everything by default).
+* Click on **Git Flow** and select the *Start New Feature* button
+* Enter *Feature Name* branch (i.e. Separate words with the character "-")
+* Let the default *Start at: Latest development branch* : this should begin on the tip of the *develop* branch.
+
