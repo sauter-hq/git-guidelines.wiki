@@ -41,3 +41,11 @@ Prepare a release for the Quality Assurance department :
 * Git Flow Checkout/SwitchTo automatically to the new create release branch ( *e.g.* *release/v3.2* )
 * Tag the version by clicking on the *Tag* button, give it a relevant name corresponding exactly to the version you are releasing ( *e.g.* v3.2.0.8-RC1 ).
 * Push the tags and the release branch.
+
+Make the final release for a version :
+* Click on the **Git Flow** button.
+* Choose the **Git Flow** action : **Finish Release**
+* Let everything as default but type in a message for the final tag ( *e.g.* 3.2 final)
+* This will end up with :
+   * The *release branch* changes are merged into *master*
+   * A tag named like the *release branch*
