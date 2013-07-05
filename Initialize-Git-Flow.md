@@ -8,9 +8,7 @@
 * Release branch prefix : release/
 * Hotfix branch prefix : hotfix/
 
-![Adding a new commit](https://github.ch.sauter-bc.com/SBA/git-guidelines/raw/master/pictures/28-06-2013%2012-18-50.png)
-
-![test](pictures/28-06-2013 12-18-50.png)
+![Adding a new commit](pictures/28-06-2013 12-18-50.png)
 
 ## Working on a new experimental feature:
 * Checkout (i.e. Checkout) the branch develop
