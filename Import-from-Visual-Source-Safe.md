@@ -16,6 +16,7 @@ To import Git repositories from Visual Source Safe these are the steps to follow
 
 2. As vss2git generates a repository containing the full-path of the previous Visual Source Safe repository:
 ![Adding a new commit](pictures/vss2git-4-Verzeichnis_auf_FP.jpg)
+
 To do so, as Git recognize perfectly file move. Simply adapt the structure of the folders by moving the files to the top level of the repository.
 
 3. Go to SourceTreeApp, open the Git repository folder (i.e. What was chosen before as __Output Settings > Directory__) choose the __File Status__ tab and add all working directory changes to the index (i.e. Select all and drop on the __Staged Changes__ file list.
