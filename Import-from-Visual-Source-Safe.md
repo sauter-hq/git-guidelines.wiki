@@ -3,7 +3,7 @@ To import Git repositories from Visual Source Safe these are the steps to follow
 
 1. Launch vss2git to import the Visual Source Safe repository to a local Git repositories
    * Define the directory to the VSS-database containing the project to import
-   * Define the Project path (VSS-path) to the project you want to extract in a directory
+   * Define the Project path (VSS-path) to the project you want to extract in a directory (respect the case-sensitive spelling)
    * Define __Output Settings > Directory__ to the path of the the new git repository to create
    * You need write-access to the path where the log-file is placed
 ![Adding a new commit](pictures/vss2git-1-Eintragungen_Start.jpg)
