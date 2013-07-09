@@ -4,6 +4,7 @@ To import Git repositories from Visual Source Safe these are the steps to follow
 1. Launch vss2git to import the Visual Source Safe repository to a local Git repositories
    * Define the Project path to the project you want to extract in a directory
    * Define __Output Settings > Directory__ to the path of the the new git repository to create
+![Adding a new commit](pictures/vss2git-1-Eintragungen_Start.jpg)
 
 2. As vss2git generates a repository containing the full-path of the previous Visual Source Safe reposiory. To do so, as Git recognize perfectly file move. Simply adapt the structure of the folders by moving the files to the top level of the repository.
 
