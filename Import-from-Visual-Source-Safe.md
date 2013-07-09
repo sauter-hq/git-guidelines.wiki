@@ -8,7 +8,7 @@ To import Git repositories from Visual Source Safe these are the steps to follow
    * You need write-access to the path where the log-file is placed
 ![Adding a new commit](pictures/vss2git-1-Eintragungen_Start.jpg)
 
-2. Some exceptions. Here are some known problems occurring during the test-processes:
+2. Some exceptions. Here are some known problems occurring during the test-procedures:
    * You need to restart the application vss2git in case of an error (i.e. the VSS-database is still ![Adding a new commit](pictures/vss2git-2-Falls_Fehler_Neustart.jpg)
 opened with VSS), a repeated "Go" doesn't suffice
    * In case of an existing .gitignore-file, all registered files/file-types throw a message
