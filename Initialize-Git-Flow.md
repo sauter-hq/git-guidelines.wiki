@@ -1,30 +1,59 @@
 * Clone your repo, this will check out branch *master*
 
-![Copy https repository url in Github Web Interface](pictures/clone-repo-copy-https-url.jpg)
-![Clone the repository with SourceTreeApp](pictures/clone-repo-in-sourcetreeapp.jpg)
+	![Copy https repository url in Github Web Interface](pictures/clone-repo-copy-https-url.jpg)
+	![Clone the repository with SourceTreeApp](pictures/clone-repo-in-sourcetreeapp.jpg)
 
 * Checkout branch *develop* and **stay on it to develop**
 
+	![Checkout branch develop](pictures/checkout-branch-develop.jpg)
+
 ## Initialize Git Flow by clicking on Git Flow and select the following for branches:
+
+Note that Git Flow should always be initialized, as it is a local configuration to ease the workflow.
+
 * Production branch : master
 * Development branch : develop
 * Feature branch prefix : feature/
 * Release branch prefix : release/
 * Hotfix branch prefix : hotfix/
 
+	![Initialize Git Flow](pictures/initialize-git-flow-config.jpg)
+
 ## Working on a new experimental feature:
-* Checkout (i.e. Checkout) the branch develop
+
+* If not already on the branch *develop*, check it out (i.e. Checkout).
+
+	![Checkout the Develop Branch](pictures/checkout-branch-develop.jpg)
+
 * Pull the new state to be up-to-date (let everything by default).
+
+	![Pull the new state to be up-to-date](pictures/pull-to-be-uptodate.jpg)
+
 * Click on **Git Flow** and select the *Start New Feature* button
-* Enter *Feature Name* branch (i.e. Separate words with the character "-")
+
+	![Click on start new Feature](pictures/click-on-startnewfeature.jpg)
+
+* Enter *Feature Name* branch (i.e. Separate words with the character "-"), this could be for example new-files-format
+
+	![Enter the new feature name](pictures/click-on-startnewfeature-entername.jpg)
+
 * Let the default *Start at: Latest development branch*, this should begin on the tip of the *develop* branch.
 
+* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. new-files-format).
+
+	![Push changes](pictures/push-changes.jpg)
+
+
 ## Working on an existing feature :
-* Checkout the branch you want to work-on (e.g. ui-redesign)
+
+* Checkout the branch you want to work-on (e.g. new-files-format)
 * Make your changes
 * Commit by clicking on the **Commit** button in the upper left corner and stage the files to be changed, then finish the commit edition by clicking on **Commit** in the bottom right corner.
+
+	![Commit changes on a new feature](pictures/commit-changes.jpg)
+
 * Click on **Pull** to get others developers changes and to be able to **Push**
-* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. ui-redesign).
+* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. new-files-format).
 
 ## Once the feature is finished you can merge back the changes into develop with Git Flow :
 * Click on Git Flow
