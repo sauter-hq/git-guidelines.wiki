@@ -8,8 +8,6 @@
 * Release branch prefix : release/
 * Hotfix branch prefix : hotfix/
 
-![Adding a new commit](pictures/28-06-2013 12-18-50.png)
-
 ## Working on a new experimental feature:
 * Checkout (i.e. Checkout) the branch develop
 * Pull the new state to be up-to-date (let everything by default).
