@@ -1,5 +1,4 @@
-
-# Software Developer Workflow
+## Software Developer Workflow
 1. [Clone Repository](wiki/Sauter-Git-Workflow-:-Clone-Repository)
 2. [Initialize Git Glow](wiki/Sauter-Git-Workflow-:-Initialize-Git-Flow) ( _i.e._ Note that Git Flow should be initialized after each clone, as it is a local configuration to automate the workflow.)
 3. [Working on a new feature](wiki/Sauter-Git-Workflow-:-Working-on-a-new-feature)
@@ -11,5 +10,5 @@
 9. [Make an hotfix](wiki/Sauter-Git-Workflow-:-Make-an-hotfix)
 
 
-# Project manager / repository maintainer workflow
+## Project manager / repository maintainer workflow
 * [Creating the initial repository](wiki/Sauter-Git-Workflow-:-Creating-the-initial-repository)
