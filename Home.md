@@ -8,8 +8,10 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 ### Common rules
 * [Git repository naming](wiki/git-naming-guidelines)
-* [Create a new repository](wiki/create-new-repository)
 * [Working with Git : Sauter Workflow](wiki/Sauter-Git-Workflow)
+    *  [Software Developer Workflow](wiki/Sauter-Git-Workflow#software-developer-workflow)
+    *  [Project manager / repository maintainer workflow](wiki/Sauter-Git-Workflow#project-manager--repository-maintainer-workflow)
+
 * [Code and Documentation](wiki/code-and-documentation)
 
 ### Recommendations for project- and organization-managers
