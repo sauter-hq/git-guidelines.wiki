@@ -1,58 +1,8 @@
 * [Clone Repository](wiki/Sauter-Git-Workflow-:-Clone-Repository)
 * [Initialize Git Glow](wiki/Sauter-Git-Workflow-:-Initialize-Git-Flow) ( _i.e._ Note that Git Flow should be initialized after each clone, as it is a local configuration to automate the workflow.)
-
-## Working on a new experimental feature:
-
-* If not already on the branch *develop*, check it out (i.e. Checkout).
-
-	![Checkout the Develop Branch](pictures/checkout-branch-develop.jpg)
-
-* Pull the new state to be up-to-date (let everything by default).
-
-	![Pull the new state to be up-to-date](pictures/pull-to-be-uptodate.jpg)
-
-* Click on **Git Flow** and select the *Start New Feature* button
-
-	![Click on start new Feature](pictures/click-on-startnewfeature.jpg)
-
-* Enter *Feature Name* branch (i.e. Separate words with the character "-"), this could be for example new-files-format
-
-	![Enter the new feature name](pictures/click-on-startnewfeature-entername.jpg)
-
-* Let the default *Start at: Latest development branch*, this should begin on the tip of the *develop* branch.
-
-* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. new-files-format).
-
-	![Push changes](pictures/push-changes.jpg)
-
-
-## Working on an existing feature :
-
-* Checkout the branch you want to work-on (e.g. new-files-format)
-* Make your changes
-* Commit by clicking on the **Commit** button in the upper left corner and stage the files to be changed, then finish the commit edition by clicking on **Commit** in the bottom right corner.
-
-	![Commit changes on a new feature](pictures/commit-changes.jpg)
-
-* Click on **Pull** to get others developers changes and to be able to **Push**
-
-	![Pull to get others developers state](pictures/pull-to-check-changes-before-commit.jpg)
-
-* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. new-files-format).
-
-
-## Once the feature is finished you can merge back the changes into develop with Git Flow :
-* Click on Git Flow
-* Click on the **Finish Feature** button
-
-	![Finish a feature](pictures/finish-feature.jpg)
-
-* On the new window select the feature to finish and merge back in the *develop* branch. Let everything by default ( *i.e.* Rebase unchecked, Delete branch checked and Force deletion unchecked).
-
-	![Confirm the feature finish, deleting the branch which was used for the feature](pictures/finish-feature-confirm.jpg)
-
-* Once done the **local** *feature branch* ( *e.g.* *feature/ui-redesign*) is merged into *develop* and the **local** *feature branch* is deleted, while the branch in the remote repository is not deleted. ( **Note:** You usually want to remove the remote branch later when you tag a final version and you know you don't need any changes to a current feature. )
-* Click on **Push** to push the changes you've made, select only the develop branch, as it's the branch you want to share with others developers : you just merged the *feature* branch into *develop*
+* [Working on a new feature](wiki/Sauter-Git-Workflow-:-Working-on-a-new-feature)
+* [Working on an existing feature](wiki/Sauter-Git-Workflow-:-Working-on-an-existing-feature)
+* [Finishing a feature : merge it back into develop](wiki/Sauter-Git-Workflow-:-Finishing-a-feature)
 
 
 ## Merge another *feature branch* into your one :
