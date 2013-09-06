@@ -10,5 +10,5 @@
 9. [Make an hotfix](wiki/Sauter-Git-Workflow-:-Make-an-hotfix)
 
 
-## Project manager / repository maintainer workflow
+## Project manager or repository maintainer workflow
 * [Creating the initial repository](wiki/Sauter-Git-Workflow-:-Creating-the-initial-repository)
