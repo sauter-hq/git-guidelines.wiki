@@ -113,7 +113,7 @@ It is possible that you are working on a *feature branch* and you need to merge 
 
 ## Make the final release for a version :
 * Checkout the *master* branch
-* Check that there no new commits since the last version tagged (_i.e._ If it's the case, see CleanNonWantedCommits)
+* Check that there are no new commits since the last version tagged (_i.e._ If it's the case, see [Remove inadvetently pushed commits](wiki/Remove-inadvertently-pushed-commits) ) : **final release should have been tested by the Quality Assurance** 
 * Checkout the *release* branch (_e.g_ The release **v3.2**)
 * Click on the **Git Flow** button.
 * Choose the **Git Flow** action : **Finish Release**
