@@ -1,23 +1,5 @@
-* Clone your repo, this will check out branch *master*
-
-	![Copy https repository url in Github Web Interface](pictures/clone-repo-copy-https-url.jpg)
-	![Clone the repository with SourceTreeApp](pictures/clone-repo-in-sourcetreeapp.jpg)
-
-* Checkout branch *develop* and **stay on it to develop**
-
-	![Checkout branch develop](pictures/checkout-branch-develop.jpg)
-
-## Initialize Git Flow by clicking on Git Flow and select the following for branches:
-
-Note that Git Flow should always be initialized, as it is a local configuration to ease the workflow.
-
-* Production branch : master
-* Development branch : develop
-* Feature branch prefix : feature/
-* Release branch prefix : release/
-* Hotfix branch prefix : hotfix/
-
-	![Initialize Git Flow](pictures/initialize-git-flow-config.jpg)
+* [Clone Repository](wiki/Sauter-Git-Workflow-:-Clone-Repository)
+* [Initialize Git Glow](wiki/Sauter-Git-Workflow-:-Initialize-Git-Flow) (_i.e._ Note that Git Flow should be initialized after each clone, as it is a local configuration to automate the workflow.)
 
 ## Working on a new experimental feature:
 
