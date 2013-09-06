@@ -1,5 +1,5 @@
 ## Software Developer Workflow
-1. [Clone Repository](/Sauter-Git-Workflow-:-Clone-Repository)
+1. [Clone Repository](Sauter-Git-Workflow-:-Clone-Repository)
 2. [Initialize Git Glow](Sauter-Git-Workflow-:-Initialize-Git-Flow) ( _i.e._ Note that Git Flow should be initialized after each clone, as it is a local configuration to automate the workflow.)
 3. [Working on a new feature](Sauter-Git-Workflow-:-Working-on-a-new-feature)
 4. [Working on an existing feature](Sauter-Git-Workflow-:-Working-on-an-existing-feature)
