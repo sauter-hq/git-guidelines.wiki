@@ -1,91 +1,14 @@
-* [Clone Repository](wiki/Sauter-Git-Workflow-:-Clone-Repository)
-* [Initialize Git Glow](wiki/Sauter-Git-Workflow-:-Initialize-Git-Flow) ( _i.e._ Note that Git Flow should be initialized after each clone, as it is a local configuration to automate the workflow.)
-* [Working on a new feature](wiki/Sauter-Git-Workflow-:-Working-on-a-new-feature)
-* [Working on an existing feature](wiki/Sauter-Git-Workflow-:-Working-on-an-existing-feature)
-* [Finishing a feature : merge it back into develop](wiki/Sauter-Git-Workflow-:-Finishing-a-feature)
 
+# Software Developer Workflow
+1. [Clone Repository](wiki/Sauter-Git-Workflow-:-Clone-Repository)
+2. [Initialize Git Glow](wiki/Sauter-Git-Workflow-:-Initialize-Git-Flow) ( _i.e._ Note that Git Flow should be initialized after each clone, as it is a local configuration to automate the workflow.)
+3. [Working on a new feature](wiki/Sauter-Git-Workflow-:-Working-on-a-new-feature)
+4. [Working on an existing feature](wiki/Sauter-Git-Workflow-:-Working-on-an-existing-feature)
+5. [Finishing a feature : merge it back into develop](wiki/Sauter-Git-Workflow-:-Finishing-a-feature)
+6. [Merge a feature branch in another feature branch](wiki/Sauter-Git-Workflow-:-Merge-a-feature-branch-in-another-feature-branch)
+7. [Prepare a release for the Quality Assurance dept.](wiki/Sauter-Git-Wokflow-:-Prepare-a-release-for-the-Quality-Assurance-dept.)
+8. [Make the final release for a version](wiki/Sauter-Git-Workflow-:-Make-the-final-release-for-a-version)
+9. [Make an hotfix](wiki/Sauter-Git-Workflow-:-Make-an-hotfix)
 
-## Merge another *feature branch* into your one :
-It is possible that you are working on a *feature branch* and you need to merge the feature of another *feature branch* to be able to develop further, to do this simply do the following :
-
-* Checkout the *feature branch* you want to take as merge source ( *e.g.* *feature/new-config-files-format*)
-
-	![Checkout the branch you want to merge](pictures/checkout-other-featurebranch-you-wanttomerge.jpg)
-
-* Checkout the *feature branch* where you want to merge things in ( *e.g.* *feature/ui-redesign*) 
-
-	![Checkout the branch you want to have as result of the merge](pictures/checkout-featurebranch-you-wanttomerge-otherone-into.jpg)
-
-* Right click on the *feature branch* you want to merge ( *e.g.* *feature/new-config-files-format*) and click on **Merge feature branch into current branch**
-
-	![Merge the other branch in the currently checked-out one](pictures/merge-featurebranch.jpg)
-
-
-
-## Prepare a release for the Quality Assurance department :
-* Checkout branch *develop* first, otherwise you won't be able to create a new release.
-* Click on the **Git Flow** button.
-* Choose the **Git Flow** action : **Start New Release**
-
-	![Start a new Release](pictures/start-new-release.jpg)
-
-* Give the release a name corresponding to the release version ( *e.g.* v3.2 )
-
-	![Give a name to the release you are creating](pictures/start-new-release-givename.jpg)
-
-* Git Flow checks automatically out the freshly created release branch ( *e.g.* *release/v3.2* )
-* Tag the version by clicking on the *Tag* button, give it a relevant name corresponding exactly to the version you are releasing ( *e.g.* v3.2.0.8-RC1 ).
-
-	![Tag the version you created](pictures/tag-the-release-version.jpg)
-
-* Push the tags and the release branch.
-
-	![Push the release branch and the related tags](pictures/push-release-and-tags.jpg)
-
-
-## Make the final release for a version :
-* Checkout the *master* branch
-* Check that there are no new commits since the last version tagged (_i.e._ If it's the case, see [Remove inadvetently pushed commits](wiki/Remove-inadvertently-pushed-commits) ) : **final release should have been tested by the Quality Assurance** 
-* Checkout the *release* branch (_e.g_ The release **v3.2**)
-* Click on the **Git Flow** button.
-* Choose the **Git Flow** action : **Finish Release**
-
-	![Finish the final release](pictures/finish-release.jpg)
-
-* Let everything as default but type in a message for the final tag ( *e.g.* 3.2 final)
-
-	![Give the final release a name](pictures/finish-release.jpg)
-
-* This will end up with :
-   * The *release branch* changes are merged into *master*
-   * A tag named like the *release branch*
-
-* If everything is as you wanted, simply push the *tags* and the *master* branch
-	![Push the tags and the master branch to finish the release](pictures/finish-release-push-tags-and-master.jpg)
-
-
-## Make a hotfix on an existing release:
-* Click on the **Git Flow** button.
-* Choose the **Git Flow** action : **Start New Hotfix**
-
-	![Start a new Hotfix](pictures/start-new-hotfix.jpg)
-
-* Give a name to the *hotfix branch* with the following pattern `<product-version>-patch-<patch-version>` ( *e.g.* *3.2.1-patch-1* )
-   * This create a branch *hotfix/<product-version>-patch-<patch-version>* ( *e.g.* *3.2.1-patch-1* )
-
-	![Start a new Hotfix](pictures/start-new-hotfix-givename.jpg)
-
-* Make the changes to fix the problem ( *i.e* Commits them)
-* Click on the **Git Flow** button.
-* Choose the **Git Flow** action : **Finish Hotfix**
-
-	![Finish hotfix](pictures/finish-hotfix.jpg)
-
-* Let everything as default, eventually type a descriptive message for the tag.
-   * This creates a tag for the hotfix, so that you can retrieve the hotfix version later, and it also merges the hotfix in *master* and *develop*. In case the merge in *master* or *develop* is not wanted, simply reset the branch to the commit just before.
-
-	![Finish hotfix](pictures/finish-hotfix-givename.jpg)
-
-* Push the *tags* and the *master* and *develop* branch to confirm that the hotfix was done.
-
-## Resolve merge problems
+# Project manager / repository maintainer workflow
+* [Creating the initial repository](wiki/Sauter-Git-Workflow-:-Creating-the-initial-repository)
