@@ -37,8 +37,8 @@ Any repository prefixed with the *lib* keyword should contains a reusable librar
 **Name structure:** lib-`<lib-name>`-`<programming-language>`
 
 **Examples :**
-* `boost-cpp` : The boost library for the C++ language
-* `spring-java` : The spring library for the java language.
+* `lib-boost-cpp` : The boost library for the C++ language
+* `lib-spring-java` : The spring library for the java language.
 
 ***
 ### study
