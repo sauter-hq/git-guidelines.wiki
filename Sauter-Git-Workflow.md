@@ -7,7 +7,7 @@
 6. [Merge a feature branch in another feature branch](./Sauter-Git-Workflow-:-Merge-a-feature-branch-in-another-feature-branch)
 7. [Prepare a release for the Quality Assurance dept.](./Sauter-Git-Wokflow-:-Prepare-a-release-for-the-Quality-Assurance-dept.)
 8. [Make the final release for a version](./Sauter-Git-Workflow-:-Make-the-final-release-for-a-version)
-9. [Make an hotfix](Sauter-Git-Workflow-:-Make-an-hotfix)
+9. [Make an hotfix](./Sauter-Git-Workflow-:-Make-an-hotfix)
 
 
 ## Project manager or repository maintainer workflow
