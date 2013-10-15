@@ -8,7 +8,7 @@
 7. [Prepare a release for the Quality Assurance dept.](./Sauter-Git-Wokflow-:-Prepare-a-release-for-the-Quality-Assurance-dept.)
 8. [Make the final release for a version](./Sauter-Git-Workflow-:-Make-the-final-release-for-a-version)
 9. [Make an hotfix](./Sauter-Git-Workflow-:-Make-an-hotfix)
-10. [Worklow overview and examples](./Sauter-Git-Workflow-:-Worklow-overview-and-examples)
+10. [Workflow overview and examples](./Sauter-Git-Workflow-:-Workflow-overview-and-examples)
 
 
 ## Project manager or repository maintainer workflow
