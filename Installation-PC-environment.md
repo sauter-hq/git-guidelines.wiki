@@ -18,3 +18,19 @@ http://code.google.com/p/msysgit/downloads/list
 2.	Vss2Git (conversion tool)  
 -> Vss2GitSetup-1.0.10.exe, latest version from here:  
 http://code.google.com/p/vss2git/downloads/list
+
+### Installation guide
+**Kdiff3:**
+-	Uncheck the integration option during the installation procedure:
+-	Let all other options as set by default
+
+**SourceTree:**
+-	Let all options as set by default during the installation procedure.
+-	After launching the application, it needs to install some other components.
+-	We need Git. The best choice is the embedded version:
+-	We do not need Mercurial:
+-	After all downloads and related installation procedures have finished, fill in your user information, check the boxes as shown and press Next:
+-	Set “Use PUTTY” (default), press “No” on the next dialog (we do not have an SSH key yet):
+-	Finish the wizard, an eventually started connection test should be skipped:
+-	In SourceTree, the options for the diff- and merge-tool must be set:
+ 
