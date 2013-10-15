@@ -19,4 +19,5 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 ### Useful helps 
 
+* [Installation PC environment](wiki/Installation-pc-environment)
 * [Import from Visual Source Safe](wiki/Import-from-Visual-Source-Safe)
