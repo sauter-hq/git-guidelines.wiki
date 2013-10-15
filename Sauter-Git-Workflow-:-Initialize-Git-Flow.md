@@ -1,9 +1,9 @@
 * Before you can initialze Git Flow for a newly cloned repository, you have to check out the branch master
-(the initialization procedure of git flow needs a local clone of this branch)
+(the initialization procedure of git flow needs a local copy of the branches master and develop)
 
 	![Checkout Master](pictures/checkout-master.jpg)
 
-This will automatically make this the active one.
+This will automatically make master the active one.
 
 * Therefore, you should immediately switch back to branch *develop* by double clicking on it.  
 **Stay on this branch to develop. Never stay on branch master to develop!**  
