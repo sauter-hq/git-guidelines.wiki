@@ -11,6 +11,3 @@
 
 	![Clone the repository with SourceTreeApp Paths](pictures/clone-repo-in-sourcetreeapp-paths.jpg)  
 
-* TODELETE Checkout branch *develop* and **stay on it to develop**
-
-	![Checkout branch develop](pictures/checkout-branch-develop.jpg)
