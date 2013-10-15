@@ -22,7 +22,12 @@ http://code.google.com/p/vss2git/downloads/list
 ### Installation guide
 **Kdiff3:**
 -	Uncheck the integration option during the installation procedure:
+
+
+	![install kdiff3 options](pictures/install-kdiff3-options.jpg)
+
 -	Let all other options as set by default
+
 
 **SourceTree:**
 -	Let all options as set by default during the installation procedure.
