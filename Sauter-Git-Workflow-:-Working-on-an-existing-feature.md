@@ -10,14 +10,15 @@ You can see them immediately in the SourceTree application:
 	![Commit changes on a new feature](pictures/commit-changes.jpg)
 Before committing changes, you have to "stage" them.
 > You can use either the buttons as shown in the picture...  
-> ...ir you can drag & drop the files you want to stage
+> ...or you can drag & drop the files you want to stage
+
 	![Drag & Drop Changes](pictures/drag&drop-changes-into-staging-area.jpg)
 
 * Click on **Pull** to get others developers changes and to be able to **Push**
 
 	![Pull to get others developers state](pictures/pull-to-check-changes-before-commit.jpg)
 
-* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. new-files-format).  
+* Click on **Push** to push the changes you've made, select only the branch you are working on.  
 Again its a good idea to use the **context menu** of the branch in the navigation bar, because the branch you are working on is selected by default
 
 	![Push Feature Branch Changes](pictures/push-feature-branch-changes.jpg)
