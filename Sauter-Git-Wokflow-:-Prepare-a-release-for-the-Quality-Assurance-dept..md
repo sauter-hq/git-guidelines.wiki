@@ -17,4 +17,10 @@ To get the Quality Assurance dept. test your work, you have to release a version
 
 * Push the tags and the release branch.
 
-	![Push the release branch and the related tags](pictures/push-release-and-tags.jpg)
+	![Push the release branch and the related tags](pictures/push-release-and-tags.jpg)  
+Again its better to use the **context menu** of the branch to get the right selection marked by default
+
+* You will find the new tag in github:
+
+	![New Tag in Github](pictures/new-tag-in-github.jpg)
+
