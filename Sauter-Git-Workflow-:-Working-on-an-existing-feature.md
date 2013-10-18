@@ -1,8 +1,17 @@
-* Checkout the branch you want to work-on (e.g. new-files-format)
-* Make your changes
+* Checkout the branch you want to work-on (e.g. the branch "new-files-format")
+
+* Make your changes  
+You can see them immediately in the SourceTree application:
+
+	![Changes In SourceTree](pictures/changes-in-sourcetree.jpg)
+
 * Commit by clicking on the **Commit** button in the upper left corner and stage the files to be changed, then finish the commit edition by clicking on **Commit** in the bottom right corner.
 
 	![Commit changes on a new feature](pictures/commit-changes.jpg)
+Before committing changes, you have to "stage" them.
+> You can use either the buttons as shown in the picture...  
+> ...ir you can drag & drop the files you want to stage
+	![Drag & Drop Changes](pictures/drag&drop-changes-into-staging-area.jpg)
 
 * Click on **Pull** to get others developers changes and to be able to **Push**
 
