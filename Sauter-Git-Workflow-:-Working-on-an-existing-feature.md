@@ -17,4 +17,7 @@ Before committing changes, you have to "stage" them.
 
 	![Pull to get others developers state](pictures/pull-to-check-changes-before-commit.jpg)
 
-* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. new-files-format).
+* Click on **Push** to push the changes you've made, select only the branch you are working on (e.g. new-files-format).  
+Again its a good idea to use the **context menu** of the branch in the navigation bar, because the branch you are working on is selected by default
+
+	![Push Feature Branch Changes](pictures/push-feature-branch-changes.jpg)
