@@ -15,7 +15,7 @@
 	![Enter the new feature name](pictures/click-on-startnewfeature-entername.jpg)  
 Let the default *Start at: Latest development branch*, this should begin on the top of the *develop* branch.
 
-* Push your changes you've made in the feature branch.
+* Push your changes you've made in the feature branch.  
 Its a good idea to select the branch in the navigation bar and push it using the **context menu**. In that case you will get the right defaults (only the branch you are working on is selected)
 
 	![Push Feature Branch](pictures/push-feature-branch.jpg)  
@@ -23,7 +23,7 @@ Its a good idea to select the branch in the navigation bar and push it using the
 
 	![Push changes](pictures/push-changes.jpg)
 
-* After this operation you can see a new branch (your newly created branch) on github.
+* After this operation you can see a new branch (your freshly created branch) on github.
 
 	![Feature Branch On The Server](pictures/feature-branch-on-the-server.jpg)
 
