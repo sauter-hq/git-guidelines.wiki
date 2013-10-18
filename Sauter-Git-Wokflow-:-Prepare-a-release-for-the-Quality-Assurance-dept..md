@@ -1,6 +1,7 @@
 To get the Quality Assurance dept. test your work, you have to release a version from all your *feature* and  the *develop* branches. This should be done as it follows :
 
 * Checkout branch *develop* first, otherwise you won't be able to create a new release.
+
 * Click on the **Git Flow** button.
 * Choose the **Git Flow** action : **Start New Release**
 
@@ -10,7 +11,7 @@ To get the Quality Assurance dept. test your work, you have to release a version
 
 	![Give a name to the release you are creating](pictures/start-new-release-givename.jpg)
 
-* Git Flow checks automatically out the freshly created release branch ( *e.g.* *release/v3.2* )
+* Git Flow automatically checks out the freshly created release branch ( *e.g.* *release/v3.2* )
 * Tag the version by clicking on the *Tag* button, give it a relevant name corresponding exactly to the version you are releasing ( *e.g.* v3.2.0.8-RC1 ).
 
 	![Tag the version you created](pictures/tag-the-release-version.jpg)
