@@ -20,12 +20,12 @@
           MS-Word and -Excel-documents are possible to merge, but its difficult
 
 * Is it possible to lock individual branches on the server (e.g. the master-branch)?  
-**-->** No, Git has no possibility to lock individual branches on the server.  
+**-->** No, Git(hub) has no possibility to lock individual branches on the server.  
 Git only allows you to set UACL on a whole repository, not on parts of it.  
 You can only lock some local branches (client side) using git hooks. In that case you will get an error like this if you try to commit changes to your local master branch:
 
 	![Commit Not Allowed](pictures/commit-not-allowed-using-hooks.jpg)  
-**Note**: Only stay on branch develop (or some feature branches)!  
+**Disadvantage**: Project managers should not have such hooks installed, because they need to change the master branch. Alternatively they can omit these checks using a special command line option.
 
 
 
