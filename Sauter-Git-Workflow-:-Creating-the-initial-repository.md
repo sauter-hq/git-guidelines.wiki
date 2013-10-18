@@ -1,6 +1,11 @@
 1. Create a repository on Github (this will create the master branch)
 
-	![Create New Repository](pictures/create-new-repository.jpg)
+	![Create New Repository](pictures/create-new-repository.jpg)  
+> You have to give this new repository a name  
+> You should add a description  
+> All our development repositories are private  
+> Initialize the repository with a readme  
+> You may add a .gitignore-file 
 
 2. Launch SourceTree and create a branch *develop*. This will be the default branch we use and select the checkbox *Checkout New Branch* to start working on it.
 
