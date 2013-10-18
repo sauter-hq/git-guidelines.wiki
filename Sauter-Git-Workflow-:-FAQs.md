@@ -1,1 +1,3 @@
+* I want to commit my changes, but everytime I get an error like the following:
+
 * to be continued....
