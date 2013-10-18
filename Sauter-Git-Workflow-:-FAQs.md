@@ -1,21 +1,32 @@
 * I want to commit my changes, but everytime I get an error like the following:
 
-	![Forgot To Stage](pictures/forgot2stage.jpg)  
+	![Forgot To Stage](pictures/forgot2stage.jpg)
+
 **-->** You have forgot to stage your changes before committing them
-
-* I want to push my committed changes to the server, but everytime I get an error like the following:
-
-	![Forgot To Pull](pictures/forgot2pull.jpg)  
-**-->** There are some changes made by other users in your branch. You need to pull it first.
 
 * I have committed my changes but no one else can get my changes:  
 **-->** You have forgot to push your changes back to the server.  
 **Note**: Committing a file only checks it into (VSS language) your local repository. To make it public on the server, you need to push the branch with these changed files, too.    
 
+* I want to push my committed changes to the server, but everytime I get an error like the following:
+
+	![Forgot To Pull](pictures/forgot2pull.jpg)
+
+**-->** There are some changes made by other users in your branch. You need to pull it first.
+
 * Is it possible to merge binary files?  
 **-->** No, there is no way to merge binaries.  
 **Note**: Access databases (mdb-files) are also treated as binaries!  
           MS-Word and -Excel-documents are possible to merge, but its difficult
+
+* Is it possible to lock individual branches on the server (e.g. the master-branch)?  
+**-->** No, Git has no possibility to lock individual branches on the server.  
+Git only allows you to set UACL on a whole repository, not on parts of it.  
+You can only lock some local branches (client side) using git hooks. In that case you will get an error like this if you try to commit changes to your local master branch:
+
+	![Commit Not Allowed](pictures/commit-not-allowed-using-hooks.jpg)  
+**Note**: Only stay on branch develop (or some feature branches)!  
+
 
 
 
