@@ -9,7 +9,7 @@
 8. [Make the final release for a version](./Sauter-Git-Workflow-:-Make-the-final-release-for-a-version)
 9. [Make an hotfix](./Sauter-Git-Workflow-:-Make-an-hotfix)
 10. [Workflow overview and examples](./Sauter-Git-Workflow-:-Workflow-overview-and-examples)
-11. [Some issues](./Sauter-Git-Workflow-:-Some-issues) 
+11. [FAQs](./Sauter-Git-Workflow-:-faqs) 
 
 
 ## Project manager or repository maintainer workflow
