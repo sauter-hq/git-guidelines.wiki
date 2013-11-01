@@ -7,6 +7,7 @@ svn2git https://hq.ch.sauter-bc.com/svn/repository-to-import --no-minimize-url -
 ```
 
 The **authors-file** is used to give a valid author name to the commits, it looks like the following : 
+
 ```INI
 czenemar = Martin Czene <martin.czene@devpoint.org>
 staudyan = Yannic Staudt <yannic.staudt@ygraphix.net> 
@@ -21,4 +22,32 @@ bouwerob = Robert Bouwens <robert.bouwens@ch.sauter-bc.com>
 hoeneste = Stefan Hoene <stefan.hoene@ch.sauter-bc.com>
 criticalvale = Nelson Vale <nf-vale@criticalsoftware.com>
 frieddan = Daniel Friedrich <daniel.friedrich@ch.sauter-bc.com>
+```
+
+Finally you have to rewrite the history, because in _Fr. Sauter AG_ we did commits in the following form :
+```
+[FEATURE|BUG FIX|ADMIN|EDITORIAL]:
+
+Commit description
+```
+
+This is a problem in Git view of history, as you only see the first line in summary views (and only the 50 first chars of this line). This is a convention, to which you can bring the history with the following **sed** script :
+
+```
+/^\([^:]\+:[\s\n]*\)$/ {
+# Replace end-of-line after commit keyword with space.
+	N;
+	s/\n/ /g;
+
+# Loop over blank lines, delete them then.
+	:take-all-blank-lines
+	N;
+	/^\s*$/btake-all-blank-lines;
+	s/\n//g
+}
+```
+
+Run through your freshly imported git repostory :
+```Shell
+git filter-branch --msg-filter "sed -f ~/migrationSvnGit/rewriteMsg.sed" -- --all
 ```
