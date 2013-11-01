@@ -8,8 +8,8 @@ http://www.sourcetreeapp.com/download/
 3.	VS2012 source control integration for git  
 -> Microsoft.TeamFoundation.Git.Provider.msi, latest version here:  
 http://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c  
-A better integration in VS2012 for commits etc.  
-Not really necessary
+A better integration in VS2012 for commits etc., it can be seen in the following video:  
+http://channel9.msdn.com/posts/GitForVisualStudioTFS
 
 ### Installation guide
 **Kdiff3:**
