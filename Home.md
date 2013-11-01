@@ -21,3 +21,4 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 * [Installation PC environment](wiki/Installation-pc-environment)
 * [Import from Visual Source Safe](wiki/Import-from-Visual-Source-Safe)
+* [Import from Subversion](wiki/Import-from-Subversion)
