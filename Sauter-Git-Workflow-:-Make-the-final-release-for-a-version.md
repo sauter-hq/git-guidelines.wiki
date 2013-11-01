@@ -2,9 +2,12 @@ When the Quality Assurance tested everything and gave the approval to release th
 
 * Checkout the *master* branch
 
-* Check that there are no new commits since the last version tagged (_i.e._ If it's the case, see [Remove inadvetently pushed commits](Remove-inadvertently-pushed-commits) ) : **final release should have been tested by the Quality Assurance**  
-**TODO** more exact  
-**TODO** link is broken  
+* Check that there are no new commits since the last version tagged:  
+**final release should have been tested by the Quality Assurance**  
+  * You can check it on the master branch by selecting "Current Branch" in the listbox and verifying that the very last version published is on the top level.
+
+	![No Commits On Master](pictures/no-commits-on-master.jpg)
+  * Even where that is not the case, see [Remove inadvertently pushed commits](Remove-inadvertently-pushed-commits)  
 
 * Checkout the *release* branch (_e.g_ The release **v3.2**)
 
