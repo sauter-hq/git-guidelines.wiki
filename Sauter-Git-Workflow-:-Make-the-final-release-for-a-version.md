@@ -2,7 +2,7 @@ When the Quality Assurance tested everything and gave the approval to release th
 
 * Checkout the *master* branch
 
-* Check that there are no new commits since the last version tagged (_i.e._ If it's the case, see [Remove inadvetently pushed commits](wiki/Remove-inadvertently-pushed-commits) ) : **final release should have been tested by the Quality Assurance**  
+* Check that there are no new commits since the last version tagged (_i.e._ If it's the case, see [Remove inadvetently pushed commits](Remove-inadvertently-pushed-commits) ) : **final release should have been tested by the Quality Assurance**  
 **TODO** more exact  
 **TODO** link is broken  
 
