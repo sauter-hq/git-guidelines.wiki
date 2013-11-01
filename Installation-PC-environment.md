@@ -11,14 +11,6 @@ http://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb98
 A better integration in VS2012 for commits etc.  
 Not really necessary
 
-### Additional installations for VSS -> git
-1.	git (separate, not embedded version)  
--> Git-1.8.0-preview20121022.exe, latest version from here:  
-http://code.google.com/p/msysgit/downloads/list
-2.	Vss2Git (conversion tool)  
--> Vss2GitSetup-1.0.10.exe, latest version from here:  
-http://code.google.com/p/vss2git/downloads/list
-
 ### Installation guide
 **Kdiff3:**
 -	Uncheck the integration option during the installation procedure:
@@ -54,5 +46,13 @@ http://code.google.com/p/vss2git/downloads/list
 -	In SourceTree, the options for the diff- and merge-tool must be set:
 
 	![sourcetree options kdiff3](pictures/sourcetree-options-kdiff3.jpg)
+
+### Additional installations for VSS -> git
+1.	git (separate, not embedded version)  
+-> Git-1.8.0-preview20121022.exe, latest version from here:  
+http://code.google.com/p/msysgit/downloads/list
+2.	Vss2Git (conversion tool)  
+-> Vss2GitSetup-1.0.10.exe, latest version from here:  
+http://code.google.com/p/vss2git/downloads/list
 
  
