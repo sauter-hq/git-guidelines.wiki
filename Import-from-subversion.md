@@ -1,0 +1,24 @@
+Use the following command to import data from an SVN repository :
+
+```Shell
+apt-get install svn2git
+mkdir repository-name/
+svn2git https://hq.ch.sauter-bc.com/svn/repository-to-import --no-minimize-url --username your-username --metadata --authors authors-file --verbose
+```
+
+The **authors-file** is used to give a valid author name to the commits, it looks like the following : 
+```INI
+czenemar = Martin Czene <martin.czene@devpoint.org>
+staudyan = Yannic Staudt <yannic.staudt@ygraphix.net> 
+kraetyan = Yann Philipp Kraetzschmann <ypk@online.fr> 
+kraussve = Sven Krauss <sven.krauss@ch.sauter-bc.com>
+siebofab = Fabian Siebold <fabian.siebold@ch.sauter-bc.com>
+eichsjul = Julian Eichstaedt <julian.eichstaedt@ch.sauter-bc.com>
+eberldav = David Eberlein <david.eberlein@ch.sauter-bc.com>
+buhldam = Damien Buhl (alias daminetreg) <damien.buhl@lecbna.org>
+truebden = Denis Trueby <denis.trueby@ch.sauter-bc.com>
+bouwerob = Robert Bouwens <robert.bouwens@ch.sauter-bc.com>
+hoeneste = Stefan Hoene <stefan.hoene@ch.sauter-bc.com>
+criticalvale = Nelson Vale <nf-vale@criticalsoftware.com>
+frieddan = Daniel Friedrich <daniel.friedrich@ch.sauter-bc.com>
+```
