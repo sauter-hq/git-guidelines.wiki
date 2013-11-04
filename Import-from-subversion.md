@@ -31,7 +31,7 @@ Finally you have to rewrite the history, because in _Fr. Sauter AG_ we did commi
 Commit description
 ```
 
-This is a problem in Git view of history, as you only see the first line in summary views (and only the 50 first chars of this line). This is a convention, to which you can bring the history with the following **sed** script :
+This is a problem in Git view of history, as you only see the first line in summary views (and only the 50 first chars of this line). This is a convention backed by Git standards overview of logs and so on. You can convert the commits to this convention with the following *sed* script :
 
 ```sed
 /^\([A\-Z]\+:[[:space:]]*\)$/ , /^[[:space:]]*[A\-Za\-z0\-9-]\+/ {
