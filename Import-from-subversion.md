@@ -33,17 +33,22 @@ Commit description
 
 This is a problem in Git view of history, as you only see the first line in summary views (and only the 50 first chars of this line). This is a convention, to which you can bring the history with the following **sed** script :
 
-```
-/^\([^:]\+:[\s\n]*\)$/ {
-# Replace end-of-line after commit keyword with space.
-	N;
-	s/\n/ /g;
+```sed
+/^\([A\-Z]\+:[[:space:]]*\)$/ , /^[[:space:]]*[A\-Za\-z0\-9-]\+/ {
 
-# Loop over blank lines, delete them then.
-	:take-all-blank-lines
-	N;
-	/^\s*$/btake-all-blank-lines;
-	s/\n//g
+	:concat-lines-till-first-non-empty-line
+	/^\([A\-Z]\+:[[:space:]]*\)$/ {
+		N;
+		s/\n//;
+		bconcat-lines-till-first-non-empty-line
+	}
+
+	/^[[:space:]]*[A\-Za\-z0\-9-]\+/! {
+		N;
+		s/\n//;
+		bconcat-lines-till-first-non-empty-line
+	}
+	
 }
 ```
 
