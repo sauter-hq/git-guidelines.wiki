@@ -34,16 +34,17 @@ Commit description
 This is a problem in Git view of history, as you only see the first line in summary views (and only the 50 first chars of this line). This is a convention backed by Git standards overview of logs and so on. You can convert the commits to this convention with the following *sed* script :
 
 ```sed
-/^\([A\-Z]\+:[[:space:]]*\)\|\(REFACTORING\)\|\(BUGFIX\)\|\(FEATURE\)$/ , /^[[:space:]]*[A\-Za\-z0\-9-]\+/ {
-
+/\(^\(\(REFACTORING\)\|\(BUG\)\|\(BUGFIX\)\|\(FEATURE\)\)\s*:*\s*$\)\|\(^[^:]\+:\s*$\)/ , /^\s*[A\-Za\-z0\-9-]\+/ {
+	
 	:concat-lines-till-first-non-empty-line
-	/^\([A\-Z]\+:[[:space:]]*\)\|\(REFACTORING\)\|\(BUGFIX\)\|\(FEATURE\)$/ {
+	/\(^\(\(REFACTORING\)\|\(BUG\)\|\(BUGFIX\)\|\(FEATURE\)\)\s*:*\s*$\)\|\(^[^:]\+:\s*$\)/ {
+		s/\s*$/ /g;
 		N;
 		s/\n//;
 		bconcat-lines-till-first-non-empty-line
 	}
 
-	/^[[:space:]]*[A\-Za\-z0\-9-]\+/! {
+	/^\s*[A\-Za\-z0\-9-]\+/! {
 		N;
 		s/\n//;
 		bconcat-lines-till-first-non-empty-line
