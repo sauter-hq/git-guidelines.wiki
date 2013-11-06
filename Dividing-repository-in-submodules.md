@@ -41,3 +41,12 @@ git rm -r ${subdirectories}
 git submodule add ../${target_repo}.git ${subdirectories}
 git commit -m "ADMIN: Replace ${subdirectories} by ../`basename ${target_repo}`.git submodule"
 ```
+
+For example, to extract a framework-bac-bac.git repository from visionModules, we would execute the following command :
+```sh
+./generate-repo-from-subdir.sh visionModules "bam/bac/ src/com/sauter_controls/vision/bac/ test/com/sauter_controls/vision/bac/" framework-baf-bac
+```
+
+This has the effect that the **visionModules** repository get cloned as **framework-baf-bac** and that in this repositroy all commits non affecting the folders *bam/bac/*, *src/com/sauter_controls/vision/bac/*, *test/com/sauter_controls/vision/bac/* are removed from the history, so that in the end of the script execution the repository only contains files changes affected by commits made in these directories.
+
+In cases where a directory was renamed, this should be made with all the name the interesting folder had. In cases the names were reused for something else, then this should be executed on commit ranges or if this is too complex, then working with grafts is the best way.
