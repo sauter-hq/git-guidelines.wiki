@@ -4,4 +4,4 @@ Indeed this rule is there to solve a big problem : always having all the softwar
 
 To ensure that these libraries or software components can always be found by Fr. Sauter AG, we created the **External** organization, which contains repositories for all libraries we use.
 
-**External** is the place where external code, not maintained by Fr. Sauter AG is to be put. This is all that isn't under our responsibility.
+**External** is the place where external code, not maintained by Fr. Sauter AG has to be stored. Everything that isn't under our responsibility.
