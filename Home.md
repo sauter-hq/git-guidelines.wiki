@@ -12,6 +12,7 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
     *  [Software Developer Workflow](wiki/Sauter-Git-Workflow#software-developer-workflow)
     *  [Project manager / repository maintainer workflow](wiki/Sauter-Git-Workflow#project-manager--repository-maintainer-workflow)
 
+* [Open Source & Commercial Code](wiki/Open-Source-And-Commercial-Code)
 * [Code and Documentation](wiki/code-and-documentation)
 
 ### Recommendations for project- and organization-managers
