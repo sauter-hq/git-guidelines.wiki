@@ -9,7 +9,7 @@ There are different ways to divide a repository in multiple repositories, this i
 But the most standard way are submodules, and it's also the solution supported by any Git client. To divide a repository in multiple one you can use the following script:
 
 ```sh
-/bin/bash
+#/bin/bash
 #
 # generate-repo-from-subdir.sh source-repo subdirectories target-repo
 #
