@@ -1,6 +1,6 @@
 Use the following command to import data from an SVN repository :
 
-```Shell
+```sh
 apt-get install svn2git
 mkdir repository-name/
 svn2git https://hq.ch.sauter-bc.com/svn/repository-to-import --no-minimize-url --username your-username --metadata --authors authors-file --verbose
@@ -8,7 +8,7 @@ svn2git https://hq.ch.sauter-bc.com/svn/repository-to-import --no-minimize-url -
 
 The **authors-file** is used to give a valid author name to the commits, it looks like the following : 
 
-```INI
+```ini
 czenemar = Martin Czene <martin.czene@devpoint.org>
 staudyan = Yannic Staudt <yannic.staudt@ygraphix.net> 
 kraetyan = Yann Philipp Kraetzschmann <ypk@online.fr> 
@@ -33,7 +33,7 @@ Commit description
 
 This is a problem in Git view of history, as you only see the first line in summary views (and only the 50 first chars of this line). This is a convention backed by Git standards overview of logs and so on. You can convert the commits to this convention with the following *sed* script :
 
-```sed
+```sh
 /\(^\(\(REFACTORING\)\|\(BUG\)\|\(BUGFIX\)\|\(FEATURE\)\)\s*:*\s*$\)\|\(^[^:]\+:\s*$\)/ , /^\s*[A\-Za\-z0\-9-]\+/ {
 	
 	:concat-lines-till-first-non-empty-line
@@ -54,6 +54,6 @@ This is a problem in Git view of history, as you only see the first line in summ
 ```
 
 Run through your freshly imported git repostory :
-```Shell
+```sh
 git filter-branch --msg-filter "sed -f ~/migrationSvnGit/rewriteMsg.sed" -- --all
 ```
