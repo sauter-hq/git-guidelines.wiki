@@ -19,7 +19,7 @@ Any repository prefixed with the *application* keyword should contain an applica
 * `application-license-daemon` : The license daemon which can be used on any OS or platform. Or which is supposed to be usable on any platform.
 * `application-moduwebvision` : The multiplatform moduWeb Vision webserver.
 
-
+***
 ### product
 So that products can be found quickly the keyword *product* is reserved for them. In product-* repositories everything to get the product working should be available. This is either a repository contains all the source code and details on how to get the product built and working or repository linking different *git submodules* to find all the parts which allows the product creation.
 
