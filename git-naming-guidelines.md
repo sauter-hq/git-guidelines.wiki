@@ -41,6 +41,15 @@ Any repository prefixed with the *lib* keyword should contains a reusable librar
 * `lib-spring-java` : The spring library for the java language.
 
 ***
+### framework
+Any repository prefixed with the *framework* keyword should contains a framework for application or product development. A framework is different to a lib, in that that it forces the developer to develop in some specific way to benefits from the framework features. A library is a tool that can be used freely and flexibly by anyone.
+
+**Name structure:** framework-`<framework-name>`-`<framework-component>`
+
+**Examples :**
+* `framework-baf-core` : The core component of the baf framework ( *i.e.* Building Automation Framework )
+
+***
 ### study
 All the research and study projects needed to check the feasability of something will be prefixed by the *study-* keyword.
 
