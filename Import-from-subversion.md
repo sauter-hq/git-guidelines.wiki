@@ -59,4 +59,4 @@ git filter-branch --msg-filter "sed -f ~/migrationSvnGit/rewriteMsg.sed" -- --al
 ```
 
 ## Subversion imports
-[devtool-svnimport-moduwebvision](https://github.ch.sauter-bc.com/SBA-SystemSoftware-Vision/devtool-svnimport-visionmodules)
+* [devtool-svnimport-moduwebvision](https://github.ch.sauter-bc.com/SBA-SystemSoftware-Vision/devtool-svnimport-visionmodules)
