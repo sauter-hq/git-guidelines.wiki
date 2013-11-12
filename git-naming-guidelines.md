@@ -20,14 +20,23 @@ Any repository prefixed with the *application* keyword should contain an applica
 * `application-moduwebvision` : The multiplatform moduWeb Vision webserver.
 
 ***
-### product
-So that products can be found quickly the keyword *product* is reserved for them. In product-* repositories everything to get the product working should be available. This is either a repository contains all the source code and details on how to get the product built and working or repository linking different *git submodules* to find all the parts which allows the product creation.
+### framework
+Any repository prefixed with the *framework* keyword should contains a framework for application or product development. A framework is different to a lib, in that that it forces the developer to develop in some specific way to benefits from the framework features. A library is a tool that can be used freely and flexibly by anyone.
 
-**Name structure:** product-`<product-family>`-`<product-type>`-`<product-name>`
+**Name structure:** framework-`<framework-name>`-`<framework-component>`
 
 **Examples :**
-* `product-modulo5-station-ecos500` : A station of the modulo5 family known as ecos500
-* `product-sensors-pressure-sdx100g1` : A pressure sensor known as sdx100g1
+* `framework-baf-core` : The core component of the baf framework ( *i.e.* Building Automation Framework )
+
+***
+### lib
+Any repository prefixed with the *lib* keyword should contains a reusable library source code. And help on how to use it.
+
+**Name structure:** lib-`<lib-name>`-`<programming-language>`
+
+**Examples :**
+* `lib-boost-cpp` : The boost library for the C++ language
+* `lib-spring-java` : The spring library for the java language.
 
 ***
 ### os
@@ -41,23 +50,14 @@ The content of the repository is necessarily the source code an operating system
 * `os-freertos` : The freertos operating system which is platform independent, all platform specificities should be handled as branches.
 
 ***
-### lib
-Any repository prefixed with the *lib* keyword should contains a reusable library source code. And help on how to use it.
+### product
+So that products can be found quickly the keyword *product* is reserved for them. In product-* repositories everything to get the product working should be available. This is either a repository contains all the source code and details on how to get the product built and working or repository linking different *git submodules* to find all the parts which allows the product creation.
 
-**Name structure:** lib-`<lib-name>`-`<programming-language>`
-
-**Examples :**
-* `lib-boost-cpp` : The boost library for the C++ language
-* `lib-spring-java` : The spring library for the java language.
-
-***
-### framework
-Any repository prefixed with the *framework* keyword should contains a framework for application or product development. A framework is different to a lib, in that that it forces the developer to develop in some specific way to benefits from the framework features. A library is a tool that can be used freely and flexibly by anyone.
-
-**Name structure:** framework-`<framework-name>`-`<framework-component>`
+**Name structure:** product-`<product-family>`-`<product-type>`-`<product-name>`
 
 **Examples :**
-* `framework-baf-core` : The core component of the baf framework ( *i.e.* Building Automation Framework )
+* `product-modulo5-station-ecos500` : A station of the modulo5 family known as ecos500
+* `product-sensors-pressure-sdx100g1` : A pressure sensor known as sdx100g1
 
 ***
 ### study
