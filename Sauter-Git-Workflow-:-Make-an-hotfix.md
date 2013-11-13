@@ -7,15 +7,10 @@ E.g. you are currently developing the version 3.3, your very last published vers
 
 	![Start a new Hotfix](pictures/start-new-hotfix.jpg)
    * Give a name to the *hotfix branch* with the following pattern `<product-version>-patch-<patch-version>` ( *e.g.* *3.2.1-patch-1* )  
-      * This creates a branch *hotfix/<product-version>-patch-<patch-version>* ( *e.g.* *3.2.1-patch-1* ) on base of the latest 
+         * This creates a branch *hotfix/<product-version>-patch-<patch-version>* ( *e.g.* *3.2.1-patch-1* ) on base of the latest 
 
-	![Start a new Hotfix](pictures/start-new-hotfix-givename.jpg)
-
-2. Create an hotfix **on the basis of a previosly published version**.  
-E.g. you are currently developing the version 3.3, your very last published version (in branch master) is version 3.2. But you have to create an hotfix/patch for an earlier published version 2.5.
-   * **TODO**
-
-3. The **rest of the workflow** is the exact same thing in both cases.
+	![Start a new Hotfix](pictures/start-new-hotfix-givename.jpg) 
+2. The **rest of the workflow** is the exact same thing in both cases.
    * Make the changes to fix the problem ( *i.e* Commits them)
    * Click on the **Git Flow** button.
    * Choose the **Git Flow** action : **Finish Hotfix**
@@ -26,3 +21,16 @@ E.g. you are currently developing the version 3.3, your very last published vers
 
 	![Finish hotfix](pictures/finish-hotfix-givename.jpg)
    * Push the *tags* and the *master* and *develop* branch to confirm that the hotfix was done.
+
+
+3. Create an hotfix **on the basis of a previosly published version**.  
+E.g. you are currently developing the version 3.3, your very last published version (in branch master) is version 3.2.1 But you have to create an hotfix/patch for an earlier published version 3.2.
+   * Click on the **Git Flow** button.
+   * Choose the **Git Flow** action : **Start New Hotfix**
+   * Give a name to the *hotfix branch* with the following pattern `<product-version>-patch-<patch-version>` ( *e.g.* *3.2-patch-1* )  
+   * Click the ellipsis button and select the tag of the release you want to create an hotfix from. (3.2)
+      * This creates a branch *hotfix/<product-version>-patch-<patch-version>* ( *e.g.* *3.2-patch-1* ) on base of the commit with the Tag 3.2 
+
+	![Start a new Hotfix](pictures/start-new-hotfix-from-old-tag.jpg)
+  * Make the changes to fix the problem ( *i.e* Commits them)
+  * 
