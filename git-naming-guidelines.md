@@ -20,6 +20,28 @@ Any repository prefixed with the *application* keyword should contain an applica
 * `application-moduwebvision` : The multiplatform moduWeb Vision webserver.
 
 ***
+### config
+Any repository prefixed with the *config* keyword should contain only configuration for some products or server/pc setups.
+
+**Name structure:** config-`<target-program-name>`
+
+**Examples :**
+* `config-eyws500f005` : Configuration files for the signature of update packages of ey-ws500f005
+* `config-apache-proxy` : Default configuration for apache webserver as web proxy.
+
+***
+### devtool
+Any repository prefixed with the *devtool* keyword should contain a development tool which can be used on the developer pc to automate or ease some tasks.
+
+**Name structure:** devtool-`<development-tool-name>`
+
+**Examples :**
+* `devtool-sisulizer4j` : Development tool used to import sisulizer file to java properties files.
+* `devtool-licensegenerator` : Development tool which can generate developer licenses to test licensed softwate.
+* `devtool-code-reformatter` : Development tool to reformat the code base to the K&R coding principles.
+
+
+***
 ### framework
 Any repository prefixed with the *framework* keyword should contains a framework for application or product development. A framework is different to a lib, in that that it forces the developer to develop in some specific way to benefits from the framework features. A library is a tool that can be used freely and flexibly by anyone.
 
