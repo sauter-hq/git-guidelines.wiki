@@ -54,11 +54,11 @@ Any repository prefixed with the *framework* keyword should contains a framework
 ### lib
 Any repository prefixed with the *lib* keyword should contains a reusable library source code. And help on how to use it.
 
-**Name structure:** lib-`<lib-name>`-`<programming-language>`
+**Name structure:** lib-`<programming-language>`-`<lib-name>`
 
 **Examples :**
-* `lib-boost-cpp` : The boost library for the C++ language
-* `lib-spring-java` : The spring library for the java language.
+* `lib-cpp-boost` : The boost library for the C++ language
+* `lib-java-spring` : The spring library for the java language.
 
 ***
 ### os
