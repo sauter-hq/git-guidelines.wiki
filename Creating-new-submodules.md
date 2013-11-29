@@ -2,7 +2,7 @@ Submodules are an useful way to be able to integrate reusable libraries and comp
 
 Submodules are really useful when you work on a reusable component as well as on a software using this comoponent, this way you have code of both in the hand and can edit them together but commit them separately, so that other projects also benefits from the changes.
 
-* [Creating submodules : choosing wheter relative or full url](#creating-submodules--choosing-wheter-relative-or-full-url)
+* [Creating submodules : choosing wheter relative or full url](wiki/Creating-new-submodules#creating-submodules--choosing-wheter-relative-or-full-url)
 * [Creating submodule following a particular version](#creating-submodule-following-a-particular-version)
 * [Creating submodule following a given branch](#creating-submodule-following-a-give--branch)
 
