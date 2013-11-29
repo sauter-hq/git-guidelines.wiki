@@ -2,7 +2,11 @@ Submodules are an useful way to be able to integrate reusable libraries and comp
 
 Submodules are really useful when you work on a reusable component as well as on a software using this comoponent, this way you have code of both in the hand and can edit them together but commit them separately, so that other projects also benefits from the changes.
 
-# Creating submodule : choosing wheter relative or full url
+* [Creating submodules : choosing wheter relative or full url](#creating-submodules--choosing-wheter-relative-or-full-url)
+* [Creating submodule following a particular version](#creating-submodule-following-a-particular-version)
+* [Creating submodule following a given branch](#creating-submodule-following-a-give--branch)
+
+# Creating submodules : choosing wheter relative or full url
 Submodules can be created with full or absolute URL to repositories to reference. The choice of the right type depends on your needs.
 
 * Relative URL ( _e.g._ `../related-repo-in-same-organization.git` ) are useful when you want to group repositories which are part of the same project and which are likely to be edited along the others aside them by __the same team__. 
@@ -11,7 +15,7 @@ Submodules can be created with full or absolute URL to repositories to reference
 * Full URL ( _e.g._ `https://github.ch.sauter-bc.com/SomeOtherOrganization/a-repo-i-use-but-that-im-not-responsible-of.git` ) when you want to reference repositories that are not under your responsibilities and that you plan to only edit or eventually make really small patch for it ( _i.e._ A bug fix and that's it)
    * It clearly shows it's an external dependency which isn't under your responsibility, but under the one of another team.
 
-# Creating submodule which follows a single version
+# Creating submodule following a particular version
 This is useful, when you don't need the sources of the submodule to edit them, but more to have them for reference or for the sake of your build. Usually you would do this for __full url__ repositories. 
 
 ## Command line example 
@@ -30,7 +34,7 @@ git add libs/boost
 git commit -m "SUBMODULE: Added boost 1.55 as reference."
 ```
 
-# Creating submodules which follows a given branch
+# Creating submodules following a given branch
 Following some branch is needed usually when you use __relative url__ for a submodule to some repository because it's developped in the same time than your current project and need to be able to change alot of things within the submodules. Or eventually when you want always the latest version of some repository.
 
 ## Command line example
