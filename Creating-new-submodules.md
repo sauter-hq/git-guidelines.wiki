@@ -4,7 +4,7 @@ Submodules are really useful when you work on a reusable component as well as on
 
 * [Creating submodules : choosing wheter relative or full url](Creating-new-submodules#creating-submodules--choosing-wheter-relative-or-full-url)
 * [Creating submodule following a particular version](Creating-new-submodules#creating-submodule-following-a-particular-version)
-* [Creating submodules following a given branch](Creating-new-submodules#creating-submodules-following-a-give--branch)
+* [Creating submodules following a given branch](Creating-new-submodules#creating-submodules-following-a-given-branch)
 
 # Creating submodules : choosing wheter relative or full url
 Submodules can be created with full or absolute URL to repositories to reference. The choice of the right type depends on your needs.
