@@ -1,8 +1,4 @@
-### **This is document is currently work in progress!**
-### **The contents have NOT been verified for validity.**
-
 ***
-
 
 ## Git rights
 Due to technical limitations it is only possible to grant rights to individuals or teams **on a repository level**. 
@@ -11,6 +7,7 @@ It is **not currently possible** to grant special rights to specific folders or 
 
 This is not specific to Github, most Git servers do not provide deeper granularity with ACLs. The reason for this is that Git has internally a limited concept of folder structure and contents. Filtering on a per-file-level can cause serious issues with certain advanced operations Git does internally. The resulting divergence between client that _did_ accept certain commits and servers that _did not_ will cause a nasty de-synchronisation.
 
+***
 
 ## Modifying a repository without write access
 If you only have read access and you desperately need to add code, here's what to do:
@@ -20,6 +17,8 @@ If you only have read access and you desperately need to add code, here's what t
 2. Work on the code, add/fix stuff.
 
 3. Create a pull request _on the Github webinterface_. The maintainer of the project can then quickly review and merge your changes into the main repository.
+
+***
 
 ## Users, Organizations, Teams
 The Github Teams and Organizations may appear a bit unconventional at first. But once you've understood them, they're fairly simple. As an added bonus, they force the ACL system to stay simple and not become full of exceptions and special cases.
@@ -51,12 +50,17 @@ Here's how they work:
 
 * An Organization can have multiple Teams
 
+***
+
 ## What permission types can a Team have?
 A Team can have exactly one (and only one!) permission type. **This type applies to this Team over all repositories inside an Organization.**
 
 However the Organization owners can decide which repositories are of interest for a Team.
 
-####Example:
+### How do I set up a team
+Team rights can be configured as explained after the jump : [How do I set up a team](https://help.github.com/articles/how-do-i-set-up-a-team).
+
+#### Example:
 * There is an Organization called "Engineering".
 * Engineering consists of 3 actual groups of people: Management, BackendCoders and FrontendCoders
 * Engineering has several projects going, each project has an own repository.
