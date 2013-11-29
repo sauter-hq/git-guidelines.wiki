@@ -20,7 +20,13 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 ### Useful helps 
 
+##### Setup 
 * [Installation PC environment](wiki/Installation-pc-environment)
+
+##### Submodules
+* [Creating new submodules](wiki/Creating-new-submodules)
 * [Dividing existing repository history in submodules](wiki/Dividing-existing-repository-history-in-submodules)
+
+##### Importing repositories
 * [Import from Visual Source Safe](wiki/Import-from-Visual-Source-Safe)
 * [Import from Subversion](wiki/Import-from-Subversion)

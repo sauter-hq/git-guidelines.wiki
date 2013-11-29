@@ -1,0 +1,49 @@
+Submodules are an useful way to be able to integrate reusable libraries and component within your project. Indeed it's possible to tell git to also fetch and check-out in some folder of your repository another repository in a specific version ( *e.g.* You need the library a with version 1.0.0 ) or branch.
+
+Submodules are really useful when you work on a reusable component as well as on a software using this comoponent, this way you have code of both in the hand and can edit them together but commit them separately, so that other projects also benefits from the changes.
+
+# Creating submodule : choosing wheter relative or full url
+Submodules can be created with full or absolute URL to repositories to reference. The choice of the right type depends on your needs.
+
+* Relative URL ( _e.g._ `../related-repo-in-same-organization.git` ) are useful when you want to group repositories which are part of the same project and which are likely to be edited along the others aside them by __the same team__. 
+   * It is so because when someone will fork the repository, he will need to fork also the related submodules.
+
+* Full URL ( _e.g._ `https://github.ch.sauter-bc.com/SomeOtherOrganization/a-repo-i-use-but-that-im-not-responsible-of.git` ) when you want to reference repositories that are not under your responsibilities and that you plan to only edit or eventually make really small patch for it ( _i.e._ A bug fix and that's it)
+   * It clearly shows it's an external dependency which isn't under your responsibility, but under the one of another team.
+
+# Creating submodule which follows a single version
+This is useful, when you don't need the sources of the submodule to edit them, but more to have them for reference or for the sake of your build. Usually you would do this for __full url__ repositories. 
+
+## Command line example 
+Create a submodule to reference **Boost 1.55.0**
+```sh
+# create a folder libs/boost with the content of the lib-cpp-boost in it
+git submodule add https://github.ch.sauter-bc.com/External/lib-cpp-boost.git libs/boost
+
+# select the right version
+cd libs/boost
+git checkout v1.55.0
+
+# add the reference to the version selected to the repository referencing the submodule
+cd -
+git add libs/boost 
+git commit -m "SUBMODULE: Added boost 1.55 as reference."
+```
+
+# Creating submodules which follows a given branch
+Following some branch is needed usually when you use __relative url__ for a submodule to some repository because it's developped in the same time than your current project and need to be able to change alot of things within the submodules. Or eventually when you want always the latest version of some repository.
+
+## Command line example
+In a repository for a server application, you create a submodule to reference the _develop_ branch of **application-client** which is developed and needs to be changed as you change the server interface. 
+```sh
+# create a folder client/ alongside the server source code which follows the develop branch
+git submodule add -b develop ../application-client.git client/ 
+
+# add a configuration so that updates fetched from remote get merged as when you pull your repo
+git config -f .gitmodules submodule.application-client.update merge
+
+# add the reference to the branch selected to the repository referencing the submodule
+git add .gitmodules
+git add client
+git commit -m "SUBMODULE: Added client app to follow the develop branch"
+```
