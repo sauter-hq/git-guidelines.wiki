@@ -1,3 +1,5 @@
+The Sauter Git Workflow bases itself on *Git Flow* which is well appreciated by different teams around the world. It turns out that *Git Flow* is a workflow near of most software developer problematics. We tried to stay tight to *Git Flow* principles, while still tuning small points that were not optimal for Sauter's software lifecycle.
+
 ## Software Developer Workflow
 * [Clone Repository](./Sauter-Git-Workflow-:-Clone-Repository)
 * [Initialize Git Flow](./Sauter-Git-Workflow-:-Initialize-Git-Flow) ( _i.e._ Note that Git Flow should be initialized after each clone, as it is a local configuration to automate the workflow.)
