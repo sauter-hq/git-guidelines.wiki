@@ -1,7 +1,7 @@
-* ### I want to commit my changes, but everytime I get the following error:
+* ### I want to commit my changes, but every time I get the following error:
 
-	![Forgot To Stage](pictures/forgot2stage.jpg)
-
+	![Forgot To Stage](pictures/forgot2stage.jpg)   
+<div></div>
 **-->** You have forgot to stage your changes before committing them
 
 * ### I have committed my changes but no one else can get my changes:  
@@ -11,7 +11,7 @@
 * ### I want to push my committed changes to the server, but I get the following error:
 
 	![Forgot To Pull](pictures/forgot2pull.jpg)
-
+<div></div>
 **-->** There are some changes made by other users in your branch. You need to pull it first.
 
 * ### Is it possible to merge binary files?  
@@ -25,6 +25,7 @@ Git only allows you to set UACL on a whole repository, not on parts of it.
 You can only lock some local branches (client side) using git hooks. In that case you will get an error like this if you try to commit changes to your local master branch:
 
 	![Commit Not Allowed](pictures/commit-not-allowed-using-hooks.jpg)  
+<div></div>
 **Disadvantage**: Project managers should not have such hooks installed, because they need to change the master branch. Alternatively they can omit these checks using a special command line option.
 
 
