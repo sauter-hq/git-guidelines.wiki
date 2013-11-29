@@ -10,7 +10,7 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 * [Git repository naming](wiki/git-naming-guidelines)
 * [Working with Git : Sauter Workflow](wiki/Sauter-Git-Workflow)
     *  [Software Developer Workflow](wiki/Sauter-Git-Workflow#software-developer-workflow)
-    *  [Project manager / repository maintainer workflow](wiki/Sauter-Git-Workflow#project-manager--repository-maintainer-workflow)
+    *  [Project manager / repository maintainer workflow](wiki/Sauter-Git-Workflow#project-manager-or-repository-maintainer-workflow)
 
 * [External : Where to put the Open Source & Commercial library code you use](wiki/External-:-Where-to-put-the-Open-source-and-commercial-library-code-you-use)
 * [Code and Documentation](wiki/code-and-documentation)
