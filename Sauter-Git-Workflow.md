@@ -1,4 +1,8 @@
-<img src="pictures/git-flow.png" align="left" /> The Sauter Git Workflow bases itself on *Git Flow* which is well appreciated by different teams around the world. It turns out that *Git Flow* is a workflow near of most software developer problematics. We tried to stay tight to *Git Flow* principles, while still tuning small points that were not optimal for Sauter's software lifecycle.
+<img src="pictures/git-flow.png" align="left" /> The Sauter Git Workflow bases itself on *Git Flow* which is well appreciated by different teams around the world. It turns out that *Git Flow* is a workflow near of most software developer problematics. 
+
+We tried to stay tight to *Git Flow* principles, while still tuning small points that were not optimal for Sauter's software lifecycle. And that's the point, each situation is different, even within Sauter, so don't hesitate to tweak the guideline to your particular problem. You could add pull-requests before finishing a feature, you could implement this workflow over multiple repositories or simply use it as-is. ;)
+
+***
 
 ## Software Developer Workflow
 * [Clone Repository](./Sauter-Git-Workflow-:-Clone-Repository)
