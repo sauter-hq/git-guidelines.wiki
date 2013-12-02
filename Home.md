@@ -30,3 +30,6 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 ##### Importing repositories
 * [Import from Visual Source Safe](wiki/Import-from-Visual-Source-Safe)
 * [Import from Subversion](wiki/Import-from-Subversion)
+
+##### Lessons:
+* [Introducing Git with SourceTree - System-Software-Development](documents/Introducing Git with SourceTree - System-Software-Development.pptx)
