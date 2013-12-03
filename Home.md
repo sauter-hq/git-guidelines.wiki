@@ -32,4 +32,5 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 * [Import from Subversion](wiki/Import-from-Subversion)
 
 ##### Training courses:
-* [Introducing Git with SourceTree - System-Software-Development](documents/Introducing Git with SourceTree - System-Software-Development.pptx)
+* [Introducing Git with SourceTree - System-Software-Development](documents/Introducing Git with SourceTree - System-Software-Development.pptx)  
+* [Test](documents/Test.pptx)
