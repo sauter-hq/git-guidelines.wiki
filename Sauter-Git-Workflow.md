@@ -17,6 +17,6 @@ We tried to stay tight to *Git Flow* principles, while still tuning small points
 
 ## Project manager or repository maintainer workflow
 * [Creating the initial repository](./Sauter-Git-Workflow-:-Creating-the-initial-repository)
-* [Prepare a release for the Quality Assurance dept.](./Sauter-Git-Wokflow-:-Prepare-a-release-for-the-Quality-Assurance-dept.)
+* [Prepare a release for the Quality Assurance dept.](./Sauter-Git-Workflow---Prepare-a-release-for-the-Quality-Assurance-dept.)
 * [Make the final release for a version](./Sauter-Git-Workflow-:-Make-the-final-release-for-a-version)
 * [Make an hotfix](./Sauter-Git-Workflow-:-Make-an-hotfix)
