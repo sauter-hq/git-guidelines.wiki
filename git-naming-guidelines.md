@@ -92,3 +92,12 @@ All the research and study projects needed to check the feasability of something
 * `study-ipv6forAutomationDevices` : A study about ipv6 for automation devices
 
 ***
+### building-automation-project
+This is a keyword meant for prefixing building automation project (e.g. CASE Engine Project).
+
+**Name structure:** building-automation-project-`<site>-<building>-<floor>-<room>`
+
+**Examples :**
+* `building-automation-project-sba-03-02-xx` : The automation project with documentation and CASE Engine plan for the floor where the Applied Science dept. resides.
+
+***
