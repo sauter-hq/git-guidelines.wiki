@@ -42,6 +42,15 @@ Any repository prefixed with the *devtool* keyword should contain a development 
 
 
 ***
+### testtool
+Any repository prefixed with the *testtool* keyword should contain a tool which can be used to test some aspects of a software or hardware. For example a benchmark for performance test would be an application.
+
+**Name structure:** testtool-`<testtool-tool-name>`
+
+**Examples :**
+* `testtool-perfsuite` : Performance testing suite.
+
+***
 ### framework
 Any repository prefixed with the *framework* keyword should contains a framework for application or product development. A framework is different to a lib, in that that it forces the developer to develop in some specific way to benefits from the framework features. A library is a tool that can be used freely and flexibly by anyone.
 
