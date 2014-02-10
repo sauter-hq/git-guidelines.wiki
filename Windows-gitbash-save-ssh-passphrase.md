@@ -6,7 +6,7 @@ But it doesn't work out of the box. Manually the ssh-agent musst be started and 
 To Automate things do the following:
 
 # requierements
-* ssh-key-pair stored in c:/Users/<USERNAME>/.ssh/id_rsa
+* ssh-key-pair stored in c:/Users/ <USERNAME> /.ssh/id_rsa
 * ssh public key uploaded in github-account
 * gitbash
 
