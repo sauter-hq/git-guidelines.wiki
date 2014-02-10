@@ -33,3 +33,6 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 ##### Training courses:
 * [Introducing Git with SourceTree - System-Software-Development](wiki/documents/Introducing Git with SourceTree - System-Software-Development.pptx)
+
+##### tips and tricks
+* [Win7 gitbash save ssh passphrase](wiki/Windows-gitbash-save-ssh-passphrase) 
