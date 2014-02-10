@@ -6,7 +6,7 @@ But it doesn't work out of the box. Manually the ssh-agent musst be started and 
 To Automate things do the following:
 
 # requierements
-* ssh-key-pair stored in c:/Users/ <USERNAME> /.ssh/id_rsa
+* ssh-key-pair stored in c:/Users/YOUR_USERNAME/.ssh/id_rsa
 * ssh public key uploaded in github-account
 * gitbash
 
@@ -17,7 +17,7 @@ vim ~/.bashrc
 ```
 or just with any other editor. The absolut path ist
 ```
-C:\Users\<USERNAME>\.bashrc
+C:\Users\YOUR_USERNAME\.bashrc
 ```
 add the folowing lines:
 ```
