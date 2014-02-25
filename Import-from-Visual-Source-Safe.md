@@ -38,3 +38,5 @@ To import Git repositories from Visual Source Safe these are the steps to follow
 
 7. Finish by pushing the different refs by clicking __Push__ and choosing to __Select all__ refs.
 ![Adding a new commit](pictures/vss2git-14-Push_Lokal2Server.jpg)
+
+8. At the end you should set the develop branch as the default branch on the remote repository. This is useful when cloning a repository, because you will then check out the develop branch. This is the same procedure as it is in the case if you create a new repository from scratch.
