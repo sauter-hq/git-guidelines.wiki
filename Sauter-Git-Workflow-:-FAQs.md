@@ -1,3 +1,15 @@
+###Some FAQs:
+
+[I want to commit my changes, but every time I get the following error](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#i-want-to-commit-my-changes-but-every-time-i-get-the-following-error)
+
+[I have committed my changes but no one else can get my changes](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#i-have-committed-my-changes-but-no-one-else-can-get-my-changes)
+
+[I want to push my committed changes to the server, but I get the following error](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#i-want-to-push-my-committed-changes-to-the-server-but-i-get-the-following-error)
+
+[Is it possible to merge binary files?](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#is-it-possible-to-merge-binary-files)
+
+[Is it possible to lock individual branches on the server (e.g. the master-branch)?](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#is-it-possible-to-lock-individual-branches-on-the-server-eg-the-master-branch)
+
 * ### I want to commit my changes, but every time I get the following error:
 
 	![Forgot To Stage](pictures/forgot2stage.jpg)   
