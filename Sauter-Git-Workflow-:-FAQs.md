@@ -1,14 +1,16 @@
 ###Some FAQs:
 
-[I want to commit my changes, but every time I get the following error](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#i-want-to-commit-my-changes-but-every-time-i-get-the-following-error)
+[I want to commit my changes, but every time I get the following error](./Sauter-Git-Workflow-:-faqs#i-want-to-commit-my-changes-but-every-time-i-get-the-following-error)
 
-[I have committed my changes but no one else can get my changes](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#i-have-committed-my-changes-but-no-one-else-can-get-my-changes)
+[I have committed my changes but no one else can get my changes](./Sauter-Git-Workflow-:-faqs#i-have-committed-my-changes-but-no-one-else-can-get-my-changes)
 
-[I want to push my committed changes to the server, but I get the following error](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#i-want-to-push-my-committed-changes-to-the-server-but-i-get-the-following-error)
+[I want to push my committed changes to the server, but I get the following error](./Sauter-Git-Workflow-:-faqs#i-want-to-push-my-committed-changes-to-the-server-but-i-get-the-following-error)
 
-[Is it possible to merge binary files?](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#is-it-possible-to-merge-binary-files)
+[Is it possible to merge binary files?](./Sauter-Git-Workflow-:-faqs#is-it-possible-to-merge-binary-files)
 
-[Is it possible to lock individual branches on the server (e.g. the master-branch)?](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/Sauter-Git-Workflow-:-faqs#is-it-possible-to-lock-individual-branches-on-the-server-eg-the-master-branch)
+[Is it possible to lock individual branches on the server (e.g. the master-branch)?](./Sauter-Git-Workflow-:-faqs#is-it-possible-to-lock-individual-branches-on-the-server-eg-the-master-branch)
+
+***
 
 * ### I want to commit my changes, but every time I get the following error:
 
@@ -16,9 +18,13 @@
 <div></div>
 **-->** You have forgot to stage your changes before committing them
 
+	[back to top](./Sauter-Git-Workflow-:-faqs)
+
 * ### I have committed my changes but no one else can get my changes:  
 **-->** You have forgot to push your changes back to the server.  
 **Note**: Committing a file only checks it into (VSS language) your local repository. To make it public on the server, you need to push the branch with these changed files, too.    
+
+	[back to top](./Sauter-Git-Workflow-:-faqs)
 
 * ### I want to push my committed changes to the server, but I get the following error:
 
@@ -26,10 +32,14 @@
 <div></div>
 **-->** There are some changes made by other users in your branch. You need to pull it first.
 
+	[back to top](./Sauter-Git-Workflow-:-faqs)
+
 * ### Is it possible to merge binary files?  
 **-->** No, there is no way to merge binaries.  
 **Note**: Access databases (mdb-files) are also treated as binaries!  
           MS-Word and -Excel-documents can be merged, but its difficult
+
+	[back to top](./Sauter-Git-Workflow-:-faqs)
 
 * ### Is it possible to lock individual branches on the server (e.g. the master-branch)?  
 **-->** No, Git(hub) has no possibility to lock individual branches on the server.  
@@ -40,6 +50,7 @@ You can only lock some local branches (client side) using git hooks. In that cas
 <div></div>
 **Disadvantage**: Project managers should not have such hooks installed, because they need to change the master branch. Alternatively they can omit these checks using a special command line option.
 
+	[back to top](./Sauter-Git-Workflow-:-faqs)
 
 
 
