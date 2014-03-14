@@ -1,5 +1,5 @@
 To import Git repositories from Visual Source Safe there are two ways you can follow.
-## First way: Create local repository with vss2git, create remote repository afterwards and link them
+### First way: Create local repository with vss2git, create remote repository afterwards and link them
 
 [Second way see below](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/_preview#second-way-create-remote-repository-clone-it-and-fill-it-with-the-content-from-vss2git)
 
