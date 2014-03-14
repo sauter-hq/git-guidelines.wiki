@@ -1,10 +1,8 @@
 To import Git repositories from Visual Source Safe there are two ways you can follow.
 ### First way: Create local repository with vss2git, create remote repository afterwards and link them
 
-[Second way see below](https://github.ch.sauter-bc.com/SBA/git-guidelines/wiki/_preview#second-way-create-remote-repository-clone-it-and-fill-it-with-the-content-from-vss2git)
+[Second way see below](Import-from-Visual-Source-Safe#second-way-create-remote-repository-clone-it-and-fill-it-with-the-content-from-vss2git)
 
-
-[Second way see below](wiki/Import-from-Visual-SourceSafe#second-way-create-remote-repository-clone-it-and-fill-it-with-the-content-from-vss2git)
 #### Disadvantage
 The .gitignore-file must be copied (added) manually from somewhere else.   
 All files which are initially included in vss, but should be ignored, will always remain in your git respository (and tracked furthermore). Until you manually delete and/or untrack them.
@@ -46,7 +44,7 @@ All files which are initially included in vss, but should be ignored, will alway
 ![Adding a new commit](pictures/make-develop-the-default-branch.jpg)   
 Do not forget to add/create some teams for your repository.
 
-## Second way: Create remote repository, clone it and fill it with the content from vss2git
+### Second way: Create remote repository, clone it and fill it with the content from vss2git
 #### Disadvantage
 Some errors may occur during the vss2git-procedure (for each file which is included in vss but should be ignored).
 
