@@ -1,6 +1,5 @@
 To import Git repositories from Visual Source Safe there are two ways you can follow.
-### First way: Create local repository with vss2git, create remote repository afterwards and link them
-
+### First way: Create local repository with vss2git, create remote repository afterwards and link them.
 [Second way see below](Import-from-Visual-Source-Safe#second-way-create-remote-repository-clone-it-and-fill-it-with-the-content-from-vss2git)
 
 #### Disadvantage
@@ -43,6 +42,8 @@ All files which are initially included in vss, but should be ignored, will alway
 11. At the end you should set the develop branch as the default branch on the remote repository. This is useful when cloning a repository, because you will then check out the develop branch. This is the same procedure as it is in the case if you create a new repository from scratch.
 ![Adding a new commit](pictures/make-develop-the-default-branch.jpg)   
 Do not forget to add/create some teams for your repository.
+
+***
 
 ### Second way: Create remote repository, clone it and fill it with the content from vss2git
 #### Disadvantage
