@@ -109,6 +109,7 @@ The specifications of a project, that is to say concept document and projects **
 **Examples :**
 * `specs-opensource-license-exporter` : Requirements and statement of work for the the opensource-license-exporter tool.
 * `specs-license-system-for-devices` : The specifications of the license-system for devices.
+
 ***
 ### building-automation-project
 This is a keyword meant for prefixing building automation project (e.g. CASE Engine Project).
