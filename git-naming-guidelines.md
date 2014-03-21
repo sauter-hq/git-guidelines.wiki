@@ -101,6 +101,15 @@ All the research and study projects needed to check the feasability of something
 * `study-ipv6forAutomationDevices` : A study about ipv6 for automation devices
 
 ***
+### specs
+The specifications of a project, that is to say concept document and projects **statement-of-work** can be prefixed with *specs*. Once the project has an implementation the doc should be migrated next to the project, that is as git submodule or as git subtree.
+
+**Name structure:** specs-`<project-or-product-name>`
+
+**Examples :**
+* `specs-opensource-license-exporter` : Requirements and statement of work for the the opensource-license-exporter tool.
+* `specs-license-system-for-devices` : The specifications of the license-system for devices.
+***
 ### building-automation-project
 This is a keyword meant for prefixing building automation project (e.g. CASE Engine Project).
 
