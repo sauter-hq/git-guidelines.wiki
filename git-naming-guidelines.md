@@ -9,6 +9,8 @@ The repository names are composed of multiple *reserved keywords* separated by `
 ## Reserved keywords
 This is a list of reserved keywords for repository name compositions.
 
+* [application](wiki/git-naming-guidelines#application)
+
 ***
 ### application
 Any repository prefixed with the *application* keyword should contain an application which can run as separate process on some platform.
