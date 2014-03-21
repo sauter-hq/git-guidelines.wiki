@@ -9,7 +9,17 @@ The repository names are composed of multiple *reserved keywords* separated by `
 ## Reserved keywords
 This is a list of reserved keywords for repository name compositions.
 
-* [application](wiki/git-naming-guidelines#application)
+* [application](git-naming-guidelines#application)
+* [config](git-naming-guidelines#config)
+* [devtool](git-naming-guidelines#devtool)
+* [testtool](git-naming-guidelines#testtool)
+* [framework](git-naming-guidelines#framework)
+* [lib](git-naming-guidelines#lib)
+* [os](git-naming-guidelines#os)
+* [product](git-naming-guidelines#product)
+* [study](git-naming-guidelines#study)
+* [specs](git-naming-guidelines#specs)
+* [building-automation-project](git-naming-guidelines#building-automation-project)
 
 ***
 ### application
