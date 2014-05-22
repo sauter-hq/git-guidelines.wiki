@@ -1,5 +1,9 @@
 Once the feature is finished you can merge back the changes into develop with Git Flow :
 
+*Change to branch „develop“
+*„pull“ to the latest  commits from server
+*Change back to your feature branch
+
 * Click on Git Flow
 * Click on the **Finish Feature** button
 
