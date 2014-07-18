@@ -7,10 +7,12 @@
 > Initialize the repository with a readme  
 > You may add a .gitignore-file 
 
-2. Launch SourceTree and create a branch *develop*. This will be the default branch we use and select the checkbox *Checkout New Branch* to start working on it.
+2. Launch SourceTree and clone this repository, if it does not yet exist in your local workspace. See [clone repository](./Sauter-Git-Workflow-:-Clone-Repository)
+
+3. Create a branch *develop*. This will be the default branch we use and select the checkbox *Checkout New Branch* to start working on it.
 
 	![Create New Branch](pictures/create-new-branch.jpg)
 
-3. Push the branches by clicking on *Push* and choose *Select All* to push all branches.
+4. Push the branches by clicking on *Push* and choose *Select All* to push all branches.
 
 	![Push All Branches](pictures/push-all-branches.jpg)
