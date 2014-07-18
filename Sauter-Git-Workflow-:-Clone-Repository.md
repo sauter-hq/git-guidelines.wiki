@@ -1,4 +1,4 @@
-* Clone your repo, this will automatically check out branch *develop*  
+* Clone your repo, this will automatically check out branch *develop*, if this is the default branch. Otherwise it will checkout branch *master*   
 	(Note: In newer versions of github, this URL may be positioned on the right side)
 
 	![Copy https repository url in Github Web Interface](pictures/clone-repo-copy-https-url.jpg)
