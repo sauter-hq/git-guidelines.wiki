@@ -57,7 +57,7 @@ Any repository prefixed with the *devtool* keyword should contain a development 
 ### toolchain
 Any repository prefixed with the *toolchain* keyword should contain a compiler toolchain. Nothing else. No BSPs.
 
-**Name structure:** toolchain*[-`<architecture>`]*-`<platform>`-`<name>`
+**Name structure:** toolchain _[-`<architecture>`]_ -`<platform>`-`<name>`
 
 **Examples :**
 * `toolchain-llvm` : The llvm toolchain which is multiarchitecture per design.
