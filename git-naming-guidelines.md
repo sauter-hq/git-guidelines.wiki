@@ -12,6 +12,7 @@ This is a list of reserved keywords for repository name compositions.
 * [application](git-naming-guidelines#application)
 * [config](git-naming-guidelines#config)
 * [devtool](git-naming-guidelines#devtool)
+* [toolchain](git-naming-guidelines#toolchain)
 * [testtool](git-naming-guidelines#testtool)
 * [framework](git-naming-guidelines#framework)
 * [lib](git-naming-guidelines#lib)
@@ -52,7 +53,15 @@ Any repository prefixed with the *devtool* keyword should contain a development 
 * `devtool-licensegenerator` : Development tool which can generate developer licenses to test licensed softwate.
 * `devtool-code-reformatter` : Development tool to reformat the code base to the K&R coding principles.
 
+***
+### toolchain
+Any repository prefixed with the *toolchain* keyword should contain a compiler toolchain. Nothing else. No BSPs.
 
+**Name structure:** toolchain*[-`<architecture>`]*-`<platform>`-`<name>`
+
+**Examples :**
+* `toolchain-llvm` : The llvm toolchain which is multiarchitecture per design.
+* `toolchain-arm-phycardL-oselas-gcc` : Development tool which can generate developer licenses to test licensed softwate.
 ***
 ### testtool
 Any repository prefixed with the *testtool* keyword should contain a tool which can be used to test some aspects of a software or hardware. For example a benchmark for performance test would be an application.
