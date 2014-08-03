@@ -48,6 +48,7 @@ You can see them immediately with `git status`
   ```
 
 * After a commit it's important to  **Pull** other developers change, in order to then push a clean merged history.
+
 	```sh
   git pull origin
   ```
