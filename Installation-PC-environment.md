@@ -1,5 +1,8 @@
 ### **Installation git**
 
+* [Windows](#Windows)
+* [Linux](#Linux)
+
 ### Windows
 
 1.	KDiff3 (Difftool for diff, merge)  
