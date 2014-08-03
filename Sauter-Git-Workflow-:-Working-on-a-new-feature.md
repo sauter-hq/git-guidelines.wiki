@@ -72,7 +72,7 @@ Its a good idea to select the branch in the navigation bar and push it using the
 * Make some changes, commit them and push them :
   
   ```sh
-  git push origin feature/additional-feature 
+  git push origin feature/additional-feature
   ```
 
   > Counting objects: 3, done.
