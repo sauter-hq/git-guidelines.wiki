@@ -1,4 +1,7 @@
 
+* [SourceTree](#SourceTree)
+* [Command Line](#Command-Line) 
+
 ## SourceTree 
 
 * If not already on the branch *develop*, check it out (i.e. Checkout).
@@ -37,6 +40,7 @@ Its a good idea to select the branch in the navigation bar and push it using the
 	```sh
   git checkout develop
   ```
+
 > Switched to branch 'develop'
 > Your branch is up-to-date with 'origin/develop'.
 
@@ -46,6 +50,7 @@ Its a good idea to select the branch in the navigation bar and push it using the
   ```sh
   git pull origin
   ```
+
 > Already up-to-date.
 
 * Now start a new feature named _additional-feature_ with git flow : 
@@ -53,6 +58,7 @@ Its a good idea to select the branch in the navigation bar and push it using the
   ```sh
   git flow feature start additional-feature
   ```
+
 > Switched to a new branch 'feature/additional-feature'
 > 
 > Summary of actions:
@@ -69,6 +75,7 @@ Its a good idea to select the branch in the navigation bar and push it using the
   ```sh
   git push origin feature/additional-feature 
   ```
+
 > Counting objects: 3, done.
 > Delta compression using up to 2 threads.
 > Compressing objects: 100% (2/2), done.
