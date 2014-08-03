@@ -1,4 +1,3 @@
-
 * [SourceTree](#SourceTree)
 * [Command Line](#Command-Line) 
 
@@ -50,7 +49,7 @@ You can see them immediately with `git status`
 * After a commit it's important to  **Pull** other developers change, in order to then push a clean merged history.
 
   You chan pull changes for the remotely tracked branch as such :
-	```sh
+  ```sh
   git pull origin
   ```
 
