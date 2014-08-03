@@ -60,4 +60,4 @@ Again its better to use the **context menu** of the branch develop in the naviga
   git push origin :feature/additional-feature
   ```
   
-  This basically means push nothing in place of ( _i.e._ ":" ) *feature/additional-feature*. Which removes the branch in all it's changes were fully-merged. This way no changes can be lost.
+  This basically means push nothing in place of ( _i.e._ ":" ) *feature/additional-feature*. Which removes the branch only if all it's changes were fully-merged. This way no changes can be lost.
