@@ -37,9 +37,9 @@ Its a good idea to select the branch in the navigation bar and push it using the
 
 * If not already on the branch *develop*, check it out (i.e. Checkout).
 
-	```sh
-  git checkout develop
-  ```
+```sh
+git checkout develop
+```
 
 > Switched to branch 'develop'
 > Your branch is up-to-date with 'origin/develop'.
