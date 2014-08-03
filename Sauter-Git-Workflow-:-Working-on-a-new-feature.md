@@ -37,12 +37,12 @@ Its a good idea to select the branch in the navigation bar and push it using the
 
 * If not already on the branch *develop*, check it out (i.e. Checkout).
 
-```sh
-git checkout develop
-```
+  ```sh
+  git checkout develop
+  ```
 
-> Switched to branch 'develop'
-> Your branch is up-to-date with 'origin/develop'.
+  > Switched to branch 'develop'
+  > Your branch is up-to-date with 'origin/develop'.
 
 
 * Pull the new state to be up-to-date (let everything by default).
@@ -51,7 +51,7 @@ git checkout develop
   git pull origin
   ```
 
-> Already up-to-date.
+  > Already up-to-date.
 
 * Now start a new feature named _additional-feature_ with git flow : 
 
@@ -59,16 +59,15 @@ git checkout develop
   git flow feature start additional-feature
   ```
 
-> Switched to a new branch 'feature/additional-feature'
-> 
-> Summary of actions:
-> - A new branch 'feature/additional-feature' was created, based on 'develop'
-> - You are now on branch 'feature/additional-feature'
-> 
-> Now, start committing on your feature. When done, use:
-> 
->      git flow feature finish additional-feature
-> 
+  > Switched to a new branch 'feature/additional-feature'
+  > 
+  > Summary of actions:
+  > - A new branch 'feature/additional-feature' was created, based on 'develop'
+  > - You are now on branch 'feature/additional-feature'
+  > 
+  > Now, start committing on your feature. When done, use:
+  > git flow feature finish additional-feature
+  > 
 
 * Make some changes, commit them and push them :
   
@@ -76,13 +75,13 @@ git checkout develop
   git push origin feature/additional-feature 
   ```
 
-> Counting objects: 3, done.
-> Delta compression using up to 2 threads.
-> Compressing objects: 100% (2/2), done.
-> Writing objects: 100% (3/3), 281 bytes | 0 bytes/s, done.
-> Total 3 (delta 1), reused 0 (delta 0)
-> To /home/daminetreg/fusion2
->    f2e7a18..36ec0b7  feature/additional-feature -> feature/additional-feature
+  > Counting objects: 3, done.
+  > Delta compression using up to 2 threads.
+  > Compressing objects: 100% (2/2), done.
+  > Writing objects: 100% (3/3), 281 bytes | 0 bytes/s, done.
+  > Total 3 (delta 1), reused 0 (delta 0)
+  > To /home/daminetreg/fusion2
+  >    f2e7a18..36ec0b7  feature/additional-feature -> feature/additional-feature
 
 * After this operation you can see a new branch (your freshly created branch) on github.
 
