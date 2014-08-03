@@ -21,7 +21,7 @@ It is possible that you are working on a *feature branch* and you need to merge 
 
 * Checkout locally the *feature branch* you want to take as merge source ( *e.g.* *feature/new-config-files-format*)
 
-	```sh
+  ```sh
   git checkout -b feature/new-config-files-format origin/feature/new-config-files-format
   git pull origin
   ```
