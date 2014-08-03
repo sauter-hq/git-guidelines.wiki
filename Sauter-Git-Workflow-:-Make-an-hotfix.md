@@ -59,18 +59,19 @@ E.g. you are currently developing the version 3.3, your very last published vers
     ```sh
     git flow hotfix start v3.2.1-patch-1 
     ```
-      Switched to a new branch 'hotfix/v3.2.1-patch-1'
 
-      Summary of actions:
-      - A new branch 'hotfix/v3.2.1-patch-1' was created, based on 'master'
-      - You are now on branch 'hotfix/v3.2.1-patch-1'
-
-      Follow-up actions:
-      - Bump the version number now!
-      - Start committing your hot fixes
-      - When done, run:
-
-           git flow hotfix finish 'v3.2.1-patch-1'
+        Switched to a new branch 'hotfix/v3.2.1-patch-1'
+        
+        Summary of actions:
+        - A new branch 'hotfix/v3.2.1-patch-1' was created, based on 'master'
+        - You are now on branch 'hotfix/v3.2.1-patch-1'
+        
+        Follow-up actions:
+        - Bump the version number now!
+        - Start committing your hot fixes
+        - When done, run:
+        
+             git flow hotfix finish 'v3.2.1-patch-1'
 
 2. The **rest of the workflow** is the exact same thing in both cases.
    * Make the changes to fix the problem ( *i.e* Commits them)
