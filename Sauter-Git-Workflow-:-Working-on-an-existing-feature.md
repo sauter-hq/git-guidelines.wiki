@@ -49,11 +49,14 @@ You can see them immediately with `git status`
 
 * After a commit it's important to  **Pull** other developers change, in order to then push a clean merged history.
 
+  You chan pull changes for the remotely tracked branch as such :
 	```sh
   git pull origin
   ```
 
 * Then **Push** the changes you've made, select only the branch you are working on.  
+
+  Finally send your changes to the others :
   ```sh
   git push origin feature/new-files-format
   ```
