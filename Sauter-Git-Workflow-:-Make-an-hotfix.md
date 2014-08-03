@@ -59,7 +59,6 @@ E.g. you are currently developing the version 3.3, your very last published vers
     ```sh
     git flow hotfix start v3.2.1-patch-1 
     ```
-
       Switched to a new branch 'hotfix/v3.2.1-patch-1'
 
       Summary of actions:
@@ -79,7 +78,6 @@ E.g. you are currently developing the version 3.3, your very last published vers
    ```sh
    git flow hotfix finish 'v3.2.1-patch-1'
    ```
-
       Summary of actions:
       - Latest objects have been fetched from 'origin'
       - Hotfix branch has been merged into 'master'
