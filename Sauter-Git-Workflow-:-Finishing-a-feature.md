@@ -4,6 +4,11 @@ Once the feature is finished you can merge back the changes into develop with Gi
 * „pull“ to the latest  commits from server
 * Change back to your feature branch
 
+* [SourceTree](#SourceTree)
+* [Command Line](#Command-Line) 
+
+## SourceTree
+
 * Click on Git Flow
 * Click on the **Finish Feature** button
 
@@ -20,3 +25,39 @@ You can see the results of this operation if you click "Show Full Output".
 
 * Click on **Push** to push the changes you've made, select only the develop branch, as it's the branch you want to share with others developers : you just merged the *feature* branch into *develop*  
 Again its better to use the **context menu** of the branch develop in the navigation bar than the push button in the toolbar.
+
+## Command-Line
+
+* To finish a feature, which means merging back the changes in develop and deleting the local feature branch, you can issue the following command :
+  ```sh
+  git flow feature finish additional-feature
+  ```
+
+      Switched to branch 'develop'
+      Your branch is up-to-date with 'origin/develop'.
+      Merge made by the 'recursive' strategy.
+       bam  | 0
+       boom | 0
+       2 files changed, 0 insertions(+), 0 deletions(-)
+       create mode 100644 bam
+       create mode 100644 boom
+      Deleted branch feature/additional-feature (was a6362ea).
+      
+      Summary of actions:
+      - The feature branch 'feature/additional-feature' was merged into 'develop'
+      - Feature branch 'feature/additional-feature' has been removed
+      - You are now on branch 'develop' 
+
+* Now you can push the merged develop branch :
+  
+  ```sh
+  git push origin develop
+  ```
+
+* And after this delete safely the feature branch available online :
+
+  ```sh
+  git push origin :feature/additional-feature
+  ```
+  
+  This basically means push nothing in place of ( _i.e._ ":" ) *feature/additional-feature*. Which removes the branch in all it's changes were fully-merged. This way no changes can be lost.
