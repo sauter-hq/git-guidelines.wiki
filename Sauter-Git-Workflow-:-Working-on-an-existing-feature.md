@@ -1,3 +1,9 @@
+
+* [SourceTree](#SourceTree)
+* [Command Line](#Command-Line) 
+
+## SourceTree
+
 * Checkout the branch you want to work-on (e.g. the branch "new-files-format")
 
 * Make your changes  
@@ -22,3 +28,31 @@ Before committing changes, you have to "stage" them.
 Again its a good idea to use the **context menu** of the branch in the navigation bar, because the branch you are working on is selected by default
 
 	![Push Feature Branch Changes](pictures/push-feature-branch-changes.jpg)
+
+## Command Line
+
+* Checkout the branch you want to work-on (e.g. the branch "new-files-format")
+
+* Make your changes  
+You can see them immediately with `git status`
+
+	![Changes In SourceTree](pictures/changes-in-gitgui.jpg)
+
+* Commit by staging the files to be changed, then finish the commit edition by clicking on **Commit** in the bottom right corner.
+
+  Using git gui is equivalent to performing staging operations via the command line :
+  ```sh
+  git add changed-file.c
+  git rm --cached changed-file-that-we-want-to-commit-later.c
+  git commit
+  ```
+
+* After a commit it's important to  **Pull** other developers change, in order to then push a clean merged history.
+	```sh
+  git pull origin
+  ```
+
+* Then **Push** the changes you've made, select only the branch you are working on.  
+  ```sh
+  git push origin feature/new-files-format
+  ```

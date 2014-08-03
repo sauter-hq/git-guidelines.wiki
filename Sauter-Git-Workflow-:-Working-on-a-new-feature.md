@@ -80,7 +80,7 @@ Its a good idea to select the branch in the navigation bar and push it using the
       Compressing objects: 100% (2/2), done.
       Writing objects: 100% (3/3), 281 bytes | 0 bytes/s, done.
       Total 3 (delta 1), reused 0 (delta 0)
-      To /home/daminetreg/fusion2
+      To github.ch.sauter-bc.com:SBA-Test/test-application.git
          f2e7a18..36ec0b7  feature/additional-feature -> feature/additional-feature
 
 * After this operation you can see a new branch (your freshly created branch) on github.
