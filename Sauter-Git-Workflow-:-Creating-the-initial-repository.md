@@ -9,8 +9,8 @@
 
 Then continue with :
 
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](./Sauter-Git-Workflow-:-Creating-the-initial-repository#sourcetree)
+* [Command Line](./Sauter-Git-Workflow-:-Creating-the-initial-repository#command-line) 
 
 # SourceTree
 
@@ -31,9 +31,11 @@ Then continue with :
   git clone reporsitory-url/repo-name.git
   ```
 
-      Cloning into 'repo-name'...
-      done.
-      Checking out files: 100% (111/111), done.
+  ```verbatim
+  Cloning into 'repo-name'...
+  done.
+  Checking out files: 100% (111/111), done.
+  ```
 
 3. Create a branch *develop*. This will be the default branch (you can set it later on github in the repository settings).
 
@@ -41,7 +43,9 @@ Then continue with :
   git checkout -b develop
   ```
 
-      Switched to a new branch 'develop'
+  ```verbatim
+  Switched to a new branch 'develop'
+  ```
 
 4. Push everything online
 
