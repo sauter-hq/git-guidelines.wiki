@@ -39,9 +39,11 @@ Its a good idea to select the branch in the navigation bar and push it using the
   ```sh
   git checkout develop
   ```
-
-      Switched to branch 'develop'
-      Your branch is up-to-date with 'origin/develop'.
+  
+  ```verbatim
+  Switched to branch 'develop'
+  Your branch is up-to-date with 'origin/develop'.
+  ```
 
 
 * Pull the new state to be up-to-date (let everything by default).
