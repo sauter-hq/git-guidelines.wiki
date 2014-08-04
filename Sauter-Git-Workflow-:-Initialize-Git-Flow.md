@@ -39,21 +39,22 @@ This will automatically make master the active one.
     ```sh
     git flow init
     ```
-That you shold let to the default as the output of git flow shown :
-> Which branch should be used for bringing forth production releases?
->    - develop
->    - master
-> Branch name for production releases: [master]   
-> 
-> Which branch should be used for integration of the "next release"?
->    - develop
-> Branch name for "next release" development: [develop] 
-> 
-> How to name your supporting branch prefixes?
-> Feature branches? [feature/] 
-> Release branches? [release/] 
-> Hotfix branches? [hotfix/] 
-> Support branches? [support/] 
-> Version tag prefix? [] 
 
-
+      That you shold let to the default as the output of git flow shown :
+      ```verbatim
+      Which branch should be used for bringing forth production releases?
+         - develop
+         - master
+      Branch name for production releases: [master]   
+      
+      Which branch should be used for integration of the "next release"?
+         - develop
+      Branch name for "next release" development: [develop] 
+    
+      How to name your supporting branch prefixes?
+      Feature branches? [feature/] 
+      Release branches? [release/] 
+      Hotfix branches? [hotfix/] 
+      Support branches? [support/] 
+      Version tag prefix? [] 
+      ```
