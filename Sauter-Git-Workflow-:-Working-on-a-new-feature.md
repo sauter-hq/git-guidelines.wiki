@@ -52,7 +52,9 @@ Its a good idea to select the branch in the navigation bar and push it using the
   git pull origin
   ```
 
-      Already up-to-date.
+  ```verbatim
+  Already up-to-date.
+  ```
 
 * Now start a new feature named _additional-feature_ with git flow : 
 
@@ -60,15 +62,16 @@ Its a good idea to select the branch in the navigation bar and push it using the
   git flow feature start additional-feature
   ```
 
-      Switched to a new branch 'feature/additional-feature'
-      
-      Summary of actions:
-      - A new branch 'feature/additional-feature' was created, based on 'develop'
-      - You are now on branch 'feature/additional-feature'
-      
-      Now, start committing on your feature. When done, use:
-      git flow feature finish additional-feature
+  ```verbatim
+  Switched to a new branch 'feature/additional-feature'
   
+  Summary of actions:
+  - A new branch 'feature/additional-feature' was created, based on 'develop'
+  - You are now on branch 'feature/additional-feature'
+  
+  Now, start committing on your feature. When done, use:
+  git flow feature finish additional-feature
+  ```
 
 * Make some changes, commit them and push them :
   
@@ -76,13 +79,15 @@ Its a good idea to select the branch in the navigation bar and push it using the
   git push origin feature/additional-feature
   ```
 
-      Counting objects: 3, done.
-      Delta compression using up to 2 threads.
-      Compressing objects: 100% (2/2), done.
-      Writing objects: 100% (3/3), 281 bytes | 0 bytes/s, done.
-      Total 3 (delta 1), reused 0 (delta 0)
-      To github.ch.sauter-bc.com:SBA-Test/test-application.git
-         f2e7a18..36ec0b7  feature/additional-feature -> feature/additional-feature
+  ```verbatim
+  Counting objects: 3, done.
+  Delta compression using up to 2 threads.
+  Compressing objects: 100% (2/2), done.
+  Writing objects: 100% (3/3), 281 bytes | 0 bytes/s, done.
+  Total 3 (delta 1), reused 0 (delta 0)
+  To github.ch.sauter-bc.com:SBA-Test/test-application.git
+     f2e7a18..36ec0b7  feature/additional-feature -> feature/additional-feature
+  ```
 
 * After this operation you can see a new branch (your freshly created branch) on github.
 
