@@ -4,8 +4,8 @@ Once the feature is finished you can merge back the changes into develop with Gi
 * „pull“ to the latest  commits from server
 * Change back to your feature branch
 
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](./Sauter-Git-Workflow-:-Finishing-a-feature#sourcetree)
+* [Command Line](./Sauter-Git-Workflow-:-Finishing-a-feature#command-line) 
 
 ## SourceTree
 
@@ -33,20 +33,22 @@ Again its better to use the **context menu** of the branch develop in the naviga
   git flow feature finish additional-feature
   ```
 
-      Switched to branch 'develop'
-      Your branch is up-to-date with 'origin/develop'.
-      Merge made by the 'recursive' strategy.
-       bam  | 0
-       boom | 0
-       2 files changed, 0 insertions(+), 0 deletions(-)
-       create mode 100644 bam
-       create mode 100644 boom
-      Deleted branch feature/additional-feature (was a6362ea).
-      
-      Summary of actions:
-      - The feature branch 'feature/additional-feature' was merged into 'develop'
-      - Feature branch 'feature/additional-feature' has been removed
-      - You are now on branch 'develop' 
+  ```verbatim
+  Switched to branch 'develop'
+  Your branch is up-to-date with 'origin/develop'.
+  Merge made by the 'recursive' strategy.
+   bam  | 0
+   boom | 0
+   2 files changed, 0 insertions(+), 0 deletions(-)
+   create mode 100644 bam
+   create mode 100644 boom
+  Deleted branch feature/additional-feature (was a6362ea).
+  
+  Summary of actions:
+  - The feature branch 'feature/additional-feature' was merged into 'develop'
+  - Feature branch 'feature/additional-feature' has been removed
+  - You are now on branch 'develop' 
+  ```
 
 * Now you can push the merged develop branch :
   
