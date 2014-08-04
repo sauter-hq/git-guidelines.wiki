@@ -1,5 +1,5 @@
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](./Sauter-Git-Workflow-:-Working-on-an-existing-feature#sourcetree)
+* [Command Line](./Sauter-Git-Workflow-:-Working-on-an-existing-feature#command-line) 
 
 ## SourceTree
 
@@ -33,9 +33,9 @@ Again its a good idea to use the **context menu** of the branch in the navigatio
 * Checkout the branch you want to work-on (e.g. the branch "new-files-format")
 
 * Make your changes  
-You can see them immediately with `git status`
+You can see them immediately with `git status` or with `git gui` :
 
-	![Changes In SourceTree](pictures/changes-in-gitgui.jpg)
+	![Changes In git gui](pictures/changes-in-gitgui.jpg)
 
 * Commit by staging the files to be changed, then finish the commit edition by clicking on **Commit** in the bottom right corner.
 
