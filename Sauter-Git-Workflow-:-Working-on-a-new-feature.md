@@ -1,5 +1,5 @@
-* [SourceTree](./#sourcetree)
-* [Command Line](./#command-line) 
+* [SourceTree](./Sauter-Git-Workflow-:-Working-on-a-new-feature#sourcetree)
+* [Command Line](./Sauter-Git-Workflow-:-Working-on-a-new-feature#command-line) 
 
 ## SourceTree 
 
