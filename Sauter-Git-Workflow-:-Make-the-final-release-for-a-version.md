@@ -4,8 +4,8 @@ When the Quality Assurance tested everything and gave the approval to release th
 
 Then continue with :
 
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](./Sauter-Git-Workflow-:-Make-the-final-release-for-a-version#sourcetree)
+* [Command Line](./Sauter-Git-Workflow-:-Make-the-final-release-for-a-version#command-line) 
 
 # SourceTree
 
@@ -65,16 +65,18 @@ Then continue with :
   git flow release finish v3.2
   ```
 
-      Switched to branch 'master'
-      Your branch is up-to-date with 'origin/master'.
-      Deleted branch release/v3.2 (was 145694c).
+  ```verbatim
+  Switched to branch 'master'
+  Your branch is up-to-date with 'origin/master'.
+  Deleted branch release/v3.2 (was 145694c).
 
-      Summary of actions:
-      - Latest objects have been fetched from 'origin'
-      - Release branch has been merged into 'master'
-      - The release was tagged 'v3.2'
-      - Release branch has been back-merged into 'develop'
-      - Release branch 'release/v3.2' has been deleted
+  Summary of actions:
+  - Latest objects have been fetched from 'origin'
+  - Release branch has been merged into 'master'
+  - The release was tagged 'v3.2'
+  - Release branch has been back-merged into 'develop'
+  - Release branch 'release/v3.2' has been deleted
+  ```
 
 * A message to the final tag will be asked, type in a message to describe the final release ( *e.g.* 3.2 final)
 

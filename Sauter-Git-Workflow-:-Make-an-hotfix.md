@@ -1,7 +1,7 @@
 There are times where a release approved by the Quality Assurance, looking really stable still has a problem once deployed. For this you should create hotfixes, and here is how to do it:
 
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](./Sauter-Git-Workflow-:-Make-an-hotfix#sourcetree)
+* [Command Line](./Sauter-Git-Workflow-:-Make-an-hotfix#command-line) 
 
 # SourceTree
 
@@ -60,18 +60,20 @@ E.g. you are currently developing the version 3.3, your very last published vers
     git flow hotfix start v3.2.1-patch-1 
     ```
 
-            Switched to a new branch 'hotfix/v3.2.1-patch-1'
-            
-            Summary of actions:
-            - A new branch 'hotfix/v3.2.1-patch-1' was created, based on 'master'
-            - You are now on branch 'hotfix/v3.2.1-patch-1'
-            
-            Follow-up actions:
-            - Bump the version number now!
-            - Start committing your hot fixes
-            - When done, run:
-            
-                 git flow hotfix finish 'v3.2.1-patch-1'
+    ```verbatim
+    Switched to a new branch 'hotfix/v3.2.1-patch-1'
+    
+    Summary of actions:
+    - A new branch 'hotfix/v3.2.1-patch-1' was created, based on 'master'
+    - You are now on branch 'hotfix/v3.2.1-patch-1'
+    
+    Follow-up actions:
+    - Bump the version number now!
+    - Start committing your hot fixes
+    - When done, run:
+    
+         git flow hotfix finish 'v3.2.1-patch-1'
+    ```
 
 2. The **rest of the workflow** is the exact same thing in both cases.
    * Make the changes to fix the problem ( *i.e* Commits them)
@@ -80,14 +82,14 @@ E.g. you are currently developing the version 3.3, your very last published vers
    git flow hotfix finish 'v3.2.1-patch-1'
    ```
 
-            
-            Summary of actions:
-            - Latest objects have been fetched from 'origin'
-            - Hotfix branch has been merged into 'master'
-            - The hotfix was tagged 'v3.2.1-patch-1'
-            - Hotfix branch has been back-merged into 'develop'
-            - Hotfix branch 'hotfix/v3.2.1-patch-1' has been deleted
-
+   ```verbatim
+   Summary of actions:
+   - Latest objects have been fetched from 'origin'
+   - Hotfix branch has been merged into 'master'
+   - The hotfix was tagged 'v3.2.1-patch-1'
+   - Hotfix branch has been back-merged into 'develop'
+   - Hotfix branch 'hotfix/v3.2.1-patch-1' has been deleted
+   ```
 
   * This creates a tag for the hotfix, so that you can retrieve the hotfix version later, and it also merges the hotfix in *master* and *develop*. In case the merge in *master* or *develop* is not wanted, simply reset the branch to the commit just before.
 
@@ -102,13 +104,19 @@ E.g. you are currently developing the version 3.3, your very last published vers
     ```sh
     git checkout -b hotfix/v3.2-patch-1 v3.2
     ```
-      Switched to a new branch 'hotfix/v3.2-patch-1'
+
+    ```verbatim
+    Switched to a new branch 'hotfix/v3.2-patch-1'
+    ```
 
     Now the hotfix features of git flow works on it :
     ```sh
     git flow hotfix list
     ```
-      * v3.2-patch-1
+
+    ```verbatim
+    * v3.2-patch-1
+    ```
 
   * Make the changes to fix the problem ( *i.e* Commits them) 
   * Create a tag once everything is fixed
@@ -121,6 +129,7 @@ E.g. you are currently developing the version 3.3, your very last published vers
      ```sh
      git merge v3.2-patch-1
      ```
+
   * Delete the hotfix branch:  
      
      ```sh

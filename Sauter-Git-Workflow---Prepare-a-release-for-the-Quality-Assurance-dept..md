@@ -1,7 +1,7 @@
 To get the Quality Assurance dept. test your work, you have to release a version from all your *feature* and  the *develop* branches. This should be done as it follows :
 
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](./Sauter-Git-Workflow---Prepare-a-release-for-the-Quality-Assurance-dept.#sourcetree)
+* [Command Line](./Sauter-Git-Workflow---Prepare-a-release-for-the-Quality-Assurance-dept.#command-line) 
 
 # SourceTree
 
@@ -44,18 +44,20 @@ Again its better to use the **context menu** of the branch to get the right sele
   git flow release start v3.2
   ```
 
-      Switched to a new branch 'release/v3.2'
-      
-      Summary of actions:
-      - A new branch 'release/v3.2' was created, based on 'develop'
-      - You are now on branch 'release/v3.2'
-      
-      Follow-up actions:
-      - Bump the version number now!
-      - Start committing last-minute fixes in preparing your release
-      - When done, run:
-      
-           git flow release finish 'v3.2'
+  ```verbatim
+  Switched to a new branch 'release/v3.2'
+  
+  Summary of actions:
+  - A new branch 'release/v3.2' was created, based on 'develop'
+  - You are now on branch 'release/v3.2'
+  
+  Follow-up actions:
+  - Bump the version number now!
+  - Start committing last-minute fixes in preparing your release
+  - When done, run:
+  
+       git flow release finish 'v3.2'
+  ```
 
 
 * Here you could make specific per-release for qs departments fixes, which can be merged back in the development branch when a release is finished. This is useful when you have people working on another future versions in develop.
