@@ -10,7 +10,7 @@
 
 [Is it possible to lock individual branches on the server (e.g. the master-branch)?](./Sauter-Git-Workflow-:-faqs#is-it-possible-to-lock-individual-branches-on-the-server-eg-the-master-branch)
 
-[SourceTreeApp doesn't allow me to clone, when I click on Details I get an empty window](./Sauter-Git-Workflow-:-faqs#)
+[SourceTreeApp doesn't allow me to clone, when I click on Details I get an empty window](./Sauter-Git-Workflow-:-faqs#sourcetreeapp-doesnt-allow-me-to-clone-when-i-click-on-details-i-get-an-empty-window)
 
 ***
 
