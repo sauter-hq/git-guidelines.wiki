@@ -1,6 +1,5 @@
-
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](#sourcetree)
+* [Command Line](#command-line) 
 
 ## SourceTree 
 
