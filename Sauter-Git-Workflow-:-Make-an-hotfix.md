@@ -78,18 +78,18 @@ E.g. you are currently developing the version 3.3, your very last published vers
 2. The **rest of the workflow** is the exact same thing in both cases.
    * Make the changes to fix the problem ( *i.e* Commits them)
    * Finish the hotfix :
-   ```sh
-   git flow hotfix finish 'v3.2.1-patch-1'
-   ```
-
-   ```verbatim
-   Summary of actions:
-   - Latest objects have been fetched from 'origin'
-   - Hotfix branch has been merged into 'master'
-   - The hotfix was tagged 'v3.2.1-patch-1'
-   - Hotfix branch has been back-merged into 'develop'
-   - Hotfix branch 'hotfix/v3.2.1-patch-1' has been deleted
-   ```
+     ```sh
+     git flow hotfix finish 'v3.2.1-patch-1'
+     ```
+     
+     ```verbatim
+     Summary of actions:
+     - Latest objects have been fetched from 'origin'
+     - Hotfix branch has been merged into 'master'
+     - The hotfix was tagged 'v3.2.1-patch-1'
+     - Hotfix branch has been back-merged into 'develop'
+     - Hotfix branch 'hotfix/v3.2.1-patch-1' has been deleted
+     ```
 
   * This creates a tag for the hotfix, so that you can retrieve the hotfix version later, and it also merges the hotfix in *master* and *develop*. In case the merge in *master* or *develop* is not wanted, simply reset the branch to the commit just before.
 
