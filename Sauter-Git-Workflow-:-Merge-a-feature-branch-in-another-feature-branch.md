@@ -1,7 +1,7 @@
 It is possible that you are working on a *feature branch* and you need to merge the features of another *feature branch* to be able to develop further ( _e.g._ Your new gui needs the functionality of the new config file parser), to do this simply perform the following :
 
-* [SourceTree](#SourceTree)
-* [Command Line](#Command-Line) 
+* [SourceTree](./Sauter-Git-Workflow-:-Merge-a-feature-branch-in-another-feature-branch#sourcetree)
+* [Command Line](./Sauter-Git-Workflow-:-Merge-a-feature-branch-in-another-feature-branch#command-line) 
 
 ## SourceTree
 
@@ -40,23 +40,27 @@ It is possible that you are working on a *feature branch* and you need to merge 
 
   If there are no unresolvable conflict git will ask you to create a commit to validate the merge, in case there are conflicts you'll need to open the merge resolution tool:
 
-      Auto-merging tests/t01-rawobj.c
-      CONFLICT (content): Merge conflict in tests/t01-rawobj.c
-      Removing src/revwalk.h
-      Auto-merging src/oid.c
-      Automatic merge failed; fix conflicts and then commit the result.
+  ```verbatim
+  Auto-merging tests/t01-rawobj.c
+  CONFLICT (content): Merge conflict in tests/t01-rawobj.c
+  Removing src/revwalk.h
+  Auto-merging src/oid.c
+  Automatic merge failed; fix conflicts and then commit the result.
+  ```
 
   ```sh
   git mergetool
   ```
 
-      Merging:
-      tests/t01-rawobj.c
-      
-      Normal merge conflict for 'tests/t01-rawobj.c':
-        {local}: modified file
-        {remote}: modified file
-      Hit return to start merge resolution tool (kdiff3):
+  ```verbatim
+  Merging:
+  tests/t01-rawobj.c
+  
+  Normal merge conflict for 'tests/t01-rawobj.c':
+    {local}: modified file
+    {remote}: modified file
+  Hit return to start merge resolution tool (kdiff3):
+  ```
 
   This will drive you through all the steps of the merge, and ask you which changes you want to keep and which not. When changes are two files modified at the same time it should open up kdiff3, which will present you a merge resolution window.
 
