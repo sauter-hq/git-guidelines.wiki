@@ -1,7 +1,7 @@
 ### **Installation git**
 
-* [Windows](#Windows)
-* [Linux](#Linux)
+* [Windows](./Installation-PC-environment#Windows)
+* [Linux](./Installation-PC-environment#Linux)
 
 ### Windows
 
