@@ -34,6 +34,13 @@ git add libs/boost
 git commit -m "SUBMODULE: Added boost 1.55 as reference."
 ```
 
+## Update submodules day after day
+
+Then to work all days with
+```sh
+git pull origin master --recursive
+```
+
 # Creating submodules following a given branch
 Following some branch is needed usually when you use __relative url__ for a submodule to some repository because it's developped in the same time than your current project and need to be able to change alot of things within the submodules. Or eventually when you want always the latest version of some repository.
 
@@ -50,4 +57,12 @@ git config -f .gitmodules submodule.application-client.update merge
 git add .gitmodules
 git add client
 git commit -m "SUBMODULE: Added client app to follow the develop branch"
+```
+
+## Update submodules day after day
+
+Then to work all days with
+```sh
+git pull origin master
+git submodule update --init --remote --recursive
 ```
