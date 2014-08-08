@@ -61,8 +61,15 @@ git commit -m "SUBMODULE: Added client app to follow the develop branch"
 
 ## Update submodules day after day
 
-Then to work all days with
+### First time
 ```sh
-git pull origin master
+git pull origin develop
+git submodule update --init --remote --recursive
+cd path/to/submodule/ && git checkout develop
+```
+
+### Then to work all days with
+```sh
+git pull origin develop
 git submodule update --init --remote --recursive
 ```
