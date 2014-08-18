@@ -34,6 +34,33 @@ git add libs/boost
 git commit -m "SUBMODULE: Added boost 1.55 as reference."
 ```
 
+## SourceTree example 
+Create a submodule to reference the **current commit of Case-Suite-Deployment**.   
+This submodule will always follow the (fixed) version of this particular commit until you manually update it.
+
+1. Add a new submodule choosing "Repository/Add Submodule"
+
+	![Add submodule in SourceTree](pictures/add-submodule-with-sourcetree.jpg)
+Add the url of the repository containing the desired submodule.   
+The local relative path will be inserted automatically, you can edit it.
+
+2. Now you will find a new submodule entry in your tree and also some new entries in the .gitmodules-file.
+
+	![New submodule in SourceTree](pictures/new-submodule-in-sourcetree.jpg)
+This submodule will 
+
+3. If you use the Visual Studio environment to build your applications, you have to add this new submodule to your solution.
+If this is the first submodule in your solution, you should firstly add a new folder. In the following example it is called "CASE-Suite-Submodules".   
+Now you can add this submodule using "Add/Existing Project" in the context menu of the submodules folder:
+
+	![Add submodule in Visual Studio](pictures/add-submodule-project-for-visualstudio.jpg)   
+
+   ...and select the desired project-file:   
+
+	![Choose submodule in Visual Studio](pictures/choose-submodule-project-for-visualstudio.jpg)
+
+   Do not forget to delete the existing dll from your application (the one which is now built by the submodule) and change the reference-path of the referenced dll in your application.
+
 ## Update submodules day after day
 
 Then to work all days with
