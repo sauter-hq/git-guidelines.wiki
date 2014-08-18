@@ -10,6 +10,8 @@
 
 [Is it possible to lock individual branches on the server (e.g. the master-branch)?](./Sauter-Git-Workflow-:-faqs#is-it-possible-to-lock-individual-branches-on-the-server-eg-the-master-branch)
 
+[SourceTreeApp doesn't allow me to clone, when I click on Details I get an empty window](./Sauter-Git-Workflow-:-faqs#sourcetreeapp-doesnt-allow-me-to-clone-when-i-click-on-details-i-get-an-empty-window)
+
 ***
 
 * ### I want to commit my changes, but every time I get the following error:
@@ -53,5 +55,7 @@ You can only lock some local branches (client side) using git hooks. In that cas
 	[back to top](./Sauter-Git-Workflow-:-faqs)
 
 
+* ###  SourceTreeApp doesn't allow me to clone, when I click on Details I get an empty window
+This is fun but it appears when the installer crashed in the middle or when the git support isn't enabled. To fix this click on Tools > Options > Git and click on install Embedded Git.
 
 * ### to be continued....

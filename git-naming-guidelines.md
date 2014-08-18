@@ -9,6 +9,19 @@ The repository names are composed of multiple *reserved keywords* separated by `
 ## Reserved keywords
 This is a list of reserved keywords for repository name compositions.
 
+* [application](git-naming-guidelines#application)
+* [config](git-naming-guidelines#config)
+* [devtool](git-naming-guidelines#devtool)
+* [toolchain](git-naming-guidelines#toolchain)
+* [testtool](git-naming-guidelines#testtool)
+* [framework](git-naming-guidelines#framework)
+* [lib](git-naming-guidelines#lib)
+* [os](git-naming-guidelines#os)
+* [product](git-naming-guidelines#product)
+* [study](git-naming-guidelines#study)
+* [specs](git-naming-guidelines#specs)
+* [building-automation-project](git-naming-guidelines#building-automation-project)
+
 ***
 ### application
 Any repository prefixed with the *application* keyword should contain an application which can run as separate process on some platform.
@@ -40,6 +53,15 @@ Any repository prefixed with the *devtool* keyword should contain a development 
 * `devtool-licensegenerator` : Development tool which can generate developer licenses to test licensed softwate.
 * `devtool-code-reformatter` : Development tool to reformat the code base to the K&R coding principles.
 
+***
+### toolchain
+Any repository prefixed with the *toolchain* keyword should contain a compiler toolchain. Nothing else. No BSPs.
+
+**Name structure:** toolchain _[-`<architecture>`]_ -`<platform>`-`<name>`
+
+**Examples :**
+* `toolchain-llvm` : The llvm toolchain which is multiarchitecture per design.
+* `toolchain-arm-phycardL-oselas-gcc` : Development tool which can generate developer licenses to test licensed softwate.
 
 ***
 ### testtool
@@ -99,6 +121,16 @@ All the research and study projects needed to check the feasability of something
 **Examples :**
 * `study-ConfigSimpleDevicesTool` : A study about configuration tool of simple devices
 * `study-ipv6forAutomationDevices` : A study about ipv6 for automation devices
+
+***
+### specs
+The specifications of a project, that is to say concept document and projects **statement-of-work** can be prefixed with *specs*. Once the project has an implementation the doc should be migrated next to the project, that is as git submodule or as git subtree.
+
+**Name structure:** specs-`<project-or-product-name>`
+
+**Examples :**
+* `specs-opensource-license-exporter` : Requirements and statement of work for the the opensource-license-exporter tool.
+* `specs-license-system-for-devices` : The specifications of the license-system for devices.
 
 ***
 ### building-automation-project

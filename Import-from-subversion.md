@@ -58,5 +58,5 @@ Run through your freshly imported git repostory :
 git filter-branch --msg-filter "sed -f ~/migrationSvnGit/rewriteMsg.sed" -- --all
 ```
 
-## Subversion imports
-* [devtool-svnimport-moduwebvision](https://github.ch.sauter-bc.com/SBA-SystemSoftware-Vision/devtool-svnimport-visionmodules)
+## Subversion imports scripts
+* [devtool-svnimport-sauter](https://github.ch.sauter-bc.com/SBA/devtool-svnimport-sauter)
