@@ -20,3 +20,9 @@ We tried to stay tight to *Git Flow* principles, while still tuning small points
 * [Prepare a release for the Quality Assurance dept.](./Sauter-Git-Workflow---Prepare-a-release-for-the-Quality-Assurance-dept.)
 * [Make the final release for a version](./Sauter-Git-Workflow-:-Make-the-final-release-for-a-version)
 * [Make an hotfix](./Sauter-Git-Workflow-:-Make-an-hotfix)
+
+
+## Special workflows (team dependent)
+Here are some workflows, which are found in some teams to be a good practice   
+They can also be transferred to other teams
+* [Working with hotfix candidates (CASE Engine team)](./Sauter-Git-Workflow-:-CASE Engine-Working-with-hotfix-candidates)
