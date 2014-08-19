@@ -25,4 +25,4 @@ We tried to stay tight to *Git Flow* principles, while still tuning small points
 ## Special workflows (team dependent)
 Here are some workflows, which are found in some teams to be a good practice   
 They can also be transferred to other teams
-* [Working with hotfix candidates (CASE Engine team)](./Sauter-Git-Workflow-:-CE-Working-with-hotfix-candidates)
+* [Working with hotfix candidates (CASE Engine team)](./Sauter-Git-Workflow-:-CASE Engine:-Working-with-hotfix-candidates)
