@@ -1,7 +1,16 @@
 ### UNDER CONSTRUCTION   
 
+**Description:**  
+Often the contingency arises in the event that an official version is released and a very important bug is found.  
+On the one hand, this bug should be quickly solved. But on the other hand, the management decided later whether or not to launch a patch/hotfix.  
+The project manager has two capabilities:
+ - solve this bug inside a feature on the basis of the current development (branch)
+ - create a hotfix-branch and solve it inside this branch   
+Both of these have disadvantages.  
+In the first case, you must later "cherry-pick" the changes from this feature branch and merge them into a newly created hotfix-branch on the basis of the master. This is very bold, because you must pick all commits (all of those and not more). In addition, merge conflicts may occur during this (mostly time-critical) process.    
+In the second case, if this bug should not be included in any hotfix in contrary to expectation, you have created a hotfix-branch with some code, which should not be included in any hotfix.
 
-### TODO   
+
 **The following steps must be performed by the developer who works on a very important incident (a possible „hotfix-candidate“):**
 
 1.	Checkout the master branch by double clicking on it.
@@ -46,17 +55,20 @@ They are still not included in the master branch. This is right, as it is not kn
 
 **If a real new hotfix is planned later, the project manager has to do the following additional work:**
 
-11.	The project manager must create a new hotfix-branch with the name of the hotfix (for example „3.2-patch-2014-07“).  
+1.	The project manager must create a new hotfix-branch with the name of the hotfix (for example „3.2-patch-2014-07“).  
 This can be done using git flow („start new hotfix“) as it is described in the git-guidelines.
 
-12.	The project manager must manually merge all those candidates into the hotfix, which should really be included in it.  
+2.	The project manager must manually merge all those candidates into the hotfix, which should really be included in it.  
 This can be done in the same kind as described above, i.e. by checking out the hotfix branch, selecting one candidate by one and choosing the option «merge hotfix-candidates/XYZ into current branch» for each of them.
 
-13.	After the official release of this hotfix, it should be merged into the master-branch.  
+3.	After the official release of this hotfix, it should be merged into the master-branch.  
 This can simply be done using gitflow („finish hotfix“), as it is described in the git-guidelines.  
 Do not forget to tag this patch/hotfix in the master-branch!  
 During this process, all of the changes for the included hotfix-candidates are also merged into the develop-branch again. But this has no bad influence, because git „knows“ that these merges are still performed earlier (during step 7. above).
 
-
-
-
+4.	Thereafter, all of the included hotfix-candidates could be renamed to get a better overview.  
+This seems to be a good practice, if there exist many such candidates.  
+To do that: 
+ - Rename the hotfix-candidate-branch in your local repository. For example from "IN12345" to "IN12345-in-patch-2014-07"
+ - Delete the original hotfix-candidate-branch (i.e. "IN12345") on the remote server (be careful to get the right one!)
+ - Push the renamed branch to the server.
