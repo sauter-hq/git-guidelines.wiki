@@ -1,5 +1,5 @@
 **Description:**  
-Often the contingency arises in the event that an official version is released and a very important bug is found.  
+Often the contingency arises in the event that an official version is released and a very important bug is found only later.  
 On the one hand, this bug should be quickly solved. But on the other hand, the management decided later whether or not to launch a patch/hotfix.  
 The project manager has (mainly) two capabilities:
  - Solve this bug inside a feature on the basis of the current development (branch)
