@@ -1,15 +1,20 @@
-### UNDER CONSTRUCTION   
-
 **Description:**  
 Often the contingency arises in the event that an official version is released and a very important bug is found.  
 On the one hand, this bug should be quickly solved. But on the other hand, the management decided later whether or not to launch a patch/hotfix.  
-The project manager has two capabilities:
- - solve this bug inside a feature on the basis of the current development (branch)
- - create a hotfix-branch and solve it inside this branch   
-Both of these have disadvantages.  
-In the first case, you must later "cherry-pick" the changes from this feature branch and merge them into a newly created hotfix-branch on the basis of the master. This is very bold, because you must pick all commits (all of those and not more). In addition, merge conflicts may occur during this (mostly time-critical) process.    
-In the second case, if this bug should not be included in any hotfix in contrary to expectation, you have created a hotfix-branch with some code, which should not be included in any hotfix.
+The project manager has (mainly) two capabilities:
+ - Solve this bug inside a feature on the basis of the current development (branch)
+ - Create a hotfix-branch and solve it inside this branch   
 
+Both of these have disadvantages:  
+In the first case, you must later "cherry-pick" the changes from this feature branch and merge them into a newly created hotfix-branch on the basis of the master.  
+This is very bold, because you must pick all commits (all of those but not more). In addition, violent merge conflicts may occur during this (mostly time-critical) process, because these branches were created on the basis of different source branches.    
+In the second case, if this bug should not be included in any hotfix in contrary to expectation, but others may well be included, you have created a hotfix-branch with code, where only a part of it should really be included in the hotfix.
+
+Therefore, we (the CASE Engine team) have decided to solve all those important bugs inside "hotfix-candidate"-branches which are always created on the basis of the latest master-branch.  
+After such a bug is solved (all work is done), this code (the branch) is merged into the current development branch to ensure, that it is at least contained in the code for the next version. During this process, any arising merge conflict can be solved by the developer.  
+If a hotfix containing a solution for this bug is planned later, the project-manager simply can merge the corresponding code into a newly created hotfix-branch.  
+In that case (during this very often time-critical process), no or only little merge conflicts should occur, because both branches were created on the same basis.  
+ 
 
 **The following steps must be performed by the developer who works on a very important incident (a possible „hotfix-candidate“):**
 
