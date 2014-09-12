@@ -12,6 +12,7 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
     *  [Software Developer Workflow](wiki/Sauter-Git-Workflow#software-developer-workflow)
     *  [Project manager / repository maintainer workflow](wiki/Sauter-Git-Workflow#project-manager-or-repository-maintainer-workflow)
 
+* [SBA-Technology : Where to put the code maintained by many departments](https://github.ch.sauter-bc.com/SBA-Technology/ABOUT)
 * [External : Where to put the Open Source & Commercial library code you use](wiki/External-:-Where-to-put-the-Open-source-and-commercial-library-code-you-use)
 * [Code and Documentation](wiki/code-and-documentation)
 
