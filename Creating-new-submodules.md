@@ -24,8 +24,6 @@ Create a submodule to reference **Boost 1.55.0**
 # create a folder libs/boost with the content of the lib-cpp-boost in it
 git submodule add https://github.ch.sauter-bc.com/External/lib-cpp-boost.git libs/boost
 
-git config -f .gitmodules submodule."libs/boost".update none
-
 # select the right version
 cd libs/boost
 git checkout v1.55.0
