@@ -20,6 +20,7 @@ This is a list of reserved keywords for repository name compositions.
 * [product](git-naming-guidelines#product)
 * [study](git-naming-guidelines#study)
 * [specs](git-naming-guidelines#specs)
+* [unittests](git-naming-guidelines#unittests)
 * [building-automation-project](git-naming-guidelines#building-automation-project)
 
 ***
@@ -131,6 +132,15 @@ The specifications of a project, that is to say concept document and projects **
 **Examples :**
 * `specs-opensource-license-exporter` : Requirements and statement of work for the the opensource-license-exporter tool.
 * `specs-license-system-for-devices` : The specifications of the license-system for devices.
+
+***
+### unittests
+This keyword is thought for repositories containing unit tests only.
+
+**Name structure:** unittests-`<project-or-product-name>`
+
+**Examples :**
+* `unittests-database` : The unittests for the database application.
 
 ***
 ### building-automation-project
