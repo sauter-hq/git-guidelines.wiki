@@ -37,4 +37,4 @@ This wiki contains the **guidelines** that should be followed on the github.ch.s
 
 ##### tips and tricks
 * [Win7 gitbash save ssh passphrase](wiki/Windows-gitbash-save-ssh-passphrase) 
-* [Compare two branches with directories side by side in kdiff3](wiki/compare-two-branch)
+* [Compare two branches with directories side by side in kdiff3](wiki/Compare-two-branch's-content)
