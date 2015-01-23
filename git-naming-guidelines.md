@@ -11,6 +11,7 @@ This is a list of reserved keywords for repository name compositions.
 
 * [application](git-naming-guidelines#application)
 * [config](git-naming-guidelines#config)
+* [course](git-naming-guidelines#course)
 * [devtool](git-naming-guidelines#devtool)
 * [toolchain](git-naming-guidelines#toolchain)
 * [testtool](git-naming-guidelines#testtool)
@@ -42,6 +43,17 @@ Any repository prefixed with the *config* keyword should contain only configurat
 **Examples :**
 * `config-eyws500f005` : Configuration files for the signature of update packages of ey-ws500f005
 * `config-apache-proxy` : Default configuration for apache webserver as web proxy.
+
+***
+### course
+Any repository prefixed with the *course* keyword should contain documentation and material for a teaching course.
+
+**Name structure:** course-`<course-name>`
+
+**Examples :**
+* `course-cpp-template-metaprogramming` : Course about C++ template metaprogramming.
+* `course-algebra` : Course about algebra.
+
 
 ***
 ### devtool
