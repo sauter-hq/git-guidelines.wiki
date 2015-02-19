@@ -26,13 +26,15 @@ This is a list of reserved keywords for repository name compositions.
 
 ***
 ### application, app
-Any repository prefixed with the *application* keyword should contain an application which can run as separate process on some platform.
+Any repository prefixed with the *application* or *app* keyword should contain an application which can run as separate process on some platform.
 
 **Name structure:** application _[-`<target-platform>` if relevant ]_ -`<application-name>`
+**Name structure:** app _[-`<target-platform>` if relevant ]_ -`<application-name>`
 
 **Examples :**
 * `application-license-daemon` : The license daemon which can be used on any OS or platform. Or which is supposed to be usable on any platform.
 * `application-moduwebvision` : The multiplatform moduWeb Vision webserver.
+* `app-alien-bus-connector` : The application for alien bus connection.
 
 ***
 ### config
