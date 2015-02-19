@@ -9,7 +9,7 @@ The repository names are composed of multiple *reserved keywords* separated by `
 ## Reserved keywords
 This is a list of reserved keywords for repository name compositions.
 
-* [application](git-naming-guidelines#application)
+* [application,app](git-naming-guidelines#application)
 * [config](git-naming-guidelines#config)
 * [course](git-naming-guidelines#course)
 * [devtool](git-naming-guidelines#devtool)
@@ -25,7 +25,7 @@ This is a list of reserved keywords for repository name compositions.
 * [building-automation-project](git-naming-guidelines#building-automation-project)
 
 ***
-### application
+### application, app
 Any repository prefixed with the *application* keyword should contain an application which can run as separate process on some platform.
 
 **Name structure:** application _[-`<target-platform>` if relevant ]_ -`<application-name>`
