@@ -10,6 +10,7 @@ The repository names are composed of multiple *reserved keywords* separated by `
 This is a list of reserved keywords for repository name compositions.
 
 * [application,app](git-naming-guidelines#application-app)
+* [bootloader,bldr](git-naming-guidelines#bootloader-bldr)
 * [config](git-naming-guidelines#config)
 * [course](git-naming-guidelines#course)
 * [devtool](git-naming-guidelines#devtool)
