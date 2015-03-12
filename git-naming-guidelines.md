@@ -38,6 +38,16 @@ Any repository prefixed with the *application* or *app* keyword should contain a
 * `app-alien-bus-connector` : The application for alien bus connection.
 
 ***
+### bootloader, bldr
+Any repository prefixed with the *bootloader* or *bldr* keyword should contain a bootloader for some platform.
+
+**Name structure:** bootloader _[-`<target-platform>` if relevant ]_ -`<name>`
+**Name structure:** bootloader _[-`<target-platform>` if relevant ]_ -`<name>`
+
+**Examples :**
+* `bldr-lpc17xx-as521` : The bootloader for subsystems of the AS521 for lpc17xx.
+
+***
 ### config
 Any repository prefixed with the *config* keyword should contain only configuration for some products or server/pc setups.
 
