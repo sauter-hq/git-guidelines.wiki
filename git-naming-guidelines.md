@@ -18,6 +18,7 @@ This is a list of reserved keywords for repository name compositions.
 * [testtool](git-naming-guidelines#testtool)
 * [framework](git-naming-guidelines#framework)
 * [lib](git-naming-guidelines#lib)
+* [misc](git-naming-guidelines#misc)
 * [os](git-naming-guidelines#os)
 * [product](git-naming-guidelines#product)
 * [study](git-naming-guidelines#study)
@@ -118,6 +119,16 @@ Any repository prefixed with the *lib* keyword should contains a reusable librar
 * `lib-java-spring` : The spring library for the java language.
 
 ***
+### misc
+Misceallenous unsorted projects. This is mainly for import of monolithic SVN repositories.
+
+**Name structure:** misc-`<name>`
+
+**Examples :**
+* `misc-embedded-firmware` : All embedded firmware, softwares, bootloader, stuffs, docs...
+
+***
+
 ### os
 The content of the repository is necessarily the source code an operating system.
 
