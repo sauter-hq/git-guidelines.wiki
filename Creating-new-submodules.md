@@ -2,11 +2,11 @@ Submodules are an useful way to be able to integrate reusable libraries and comp
 
 Submodules are really useful when you work on a reusable component as well as on a software using this comoponent, this way you have code of both in the hand and can edit them together but commit them separately, so that other projects also benefits from the changes.
 
-* [Creating submodules : choosing wheter relative or full url](Creating-new-submodules#creating-submodules--choosing-wheter-relative-or-full-url)
+* [Creating submodules : choosing whether relative or full url](Creating-new-submodules#creating-submodules--choosing-whether-relative-or-full-url)
 * [Creating submodule following a particular version](Creating-new-submodules#creating-submodule-following-a-particular-version)
 * [Creating submodules following a given branch](Creating-new-submodules#creating-submodules-following-a-given-branch)
 
-# Creating submodules : choosing wheter relative or full url
+# Creating submodules : choosing whether relative or full url
 Submodules can be created with full or absolute URL to repositories to reference. The choice of the right type depends on your needs.
 
 * Relative URL ( _e.g._ `../related-repo-in-same-organization.git` ) are useful when you want to group repositories which are part of the same project and which are likely to be edited along the others aside them by __the same team__. 
