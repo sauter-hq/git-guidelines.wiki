@@ -10,14 +10,14 @@ To Automate things do the following:
 * ssh public key uploaded in github-account
 * gitbash
 
-# Edit .bashrc
+# Edit .bashrc or .bash_profile
 open gitbash and open the editor with:
 ```
 vim ~/.bashrc 
 ```
-or just with any other editor. The absolut path ist
+or just with any other editor. The absolute path is
 ```
-C:\Users\YOUR_USERNAME\.bashrc
+C:\Users\YOUR_USERNAME\.bash_profile
 ```
 add the folowing lines:
 ```
